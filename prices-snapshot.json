@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "fetchedAt": "2026-12-24T12:23:48.713Z",
+  "source": "nongdanviet.vn/api/gia-ca-phe + pepper upstream + gold/fx upstream",
+  "sourceUpdatedAt": "2026-12-24T10:35:00.000Z",
+  "ageSeconds": 31007,
+  "status": "stale",
+  "groups": {
+    "coffee": {
+      "status": "snapshot",
+      "source": "nongdanviet.vn/api/gia-ca-phe",
+      "sourceUpdatedAt": "2026-12-24T03:45:00.026Z",
+      "fetchedAt": "2026-12-24T12:10:44.031Z",
+      "ageSeconds": 31007
+    },
+    "pepper": {
+      "status": "live",
+      "source": "pepper upstream",
+      "sourceUpdatedAt": "2026-12-24T10:35:00.000Z",
+      "fetchedAt": "2026-12-24T12:23:50.831Z",
+      "ageSeconds": 6530
+    },
+    "gold": {
+      "status": "live",
+      "source": "gold/fx upstream",
+      "sourceUpdatedAt": "2026-12-24T07:12:07.000Z",
+      "fetchedAt": "2026-12-24T12:23:50.831Z",
+      "ageSeconds": 18703
+    }
+  },
+  "data": {
+    "domestic": [
+      { "name": "Đắk Lắk", "price": "74.200", "change": 200 },
+      { "name": "Lâm Đồng", "price": "73.600", "change": 300 },
+      { "name": "Gia Lai", "price": "74.000", "change": 200 },
+      { "name": "Đắk Nông", "price": "74.300", "change": 300 },
+      { "name": "Kon Tum", "price": "74.200", "change": 200 },
+      { "name": "Bình Phước", "price": "74.200", "change": 200 }
+    ],
+    "pepperPrices": {
+      "date": "24/12/2026",
+      "updatedAt": "17:35 24/12",
+      "regions": {
+        "gialai": { "name": "Gia Lai", "blackPrice": "131.000", "whitePrice": "---", "change": "500", "changeType": "flat" },
+        "baria": { "name": "Bà Rịa - Vũng Tàu", "blackPrice": "132.000", "whitePrice": "---", "change": "500", "changeType": "flat" },
+        "daklak": { "name": "Đắk Lắk", "blackPrice": "132.500", "whitePrice": "---", "change": "0", "changeType": "flat" },
+        "binhphuoc": { "name": "Bình Phước", "blackPrice": "131.500", "whitePrice": "---", "change": "0", "changeType": "flat" },
+        "daknong": { "name": "Đắk Nông", "blackPrice": "133.000", "whitePrice": "---", "change": "500", "changeType": "flat" }
+      },
+      "allProvinces": [
+        { "id": "pepper-gcp-1", "province": "Gia Lai", "area": "Tây Nguyên", "blackPrice": "131.000", "whitePrice": "—", "change": "500", "changeType": "flat" },
+        { "id": "pepper-gcp-2", "province": "Bà Rịa - Vũng Tàu", "area": "Đông Nam Bộ", "blackPrice": "132.000", "whitePrice": "—", "change": "500", "changeType": "flat" },
+        { "id": "pepper-gcp-3", "province": "Đắk Lắk", "area": "Tây Nguyên", "blackPrice": "132.500", "whitePrice": "—", "change": "0", "changeType": "flat" },
+        { "id": "pepper-gcp-4", "province": "Bình Phước", "area": "Đông Nam Bộ", "blackPrice": "131.500", "whitePrice": "—", "change": "0", "changeType": "flat" },
+        { "id": "pepper-gcp-5", "province": "Đắk Nông", "area": "Tây Nguyên", "blackPrice": "133.000", "whitePrice": "—", "change": "500", "changeType": "flat" }
+      ]
+    },
+    "goldRate": {
+      "gold_price": { "sjc_buy": "131,500", "sjc_sell": "135,500" },
+      "usd_rate": {
+        "vcb_usd_buy": 25740,
+        "vcb_usd_sell": 26150,
+        "vcb_usd_transfer": 25770,
+        "time_update": "2026-12-24 14:12:07",
+        "vcb_inr_buy": 0,
+        "vcb_inr_sell": 290.06,
+        "vcb_inr_transfer": 278.08
+      }
+    }
+  },
+  "sources": {
+    "coffee": "snapshot",
+    "durian": "stale",
+    "pepper": "ok",
+    "gold": "ok"
+  }
+}
