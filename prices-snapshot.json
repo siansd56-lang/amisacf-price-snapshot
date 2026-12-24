@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "fetchedAt": "2026-12-24T15:47:52.360Z",
+  "fetchedAt": "2026-12-24T20:10:27.098Z",
   "source": "nongdanviet.vn/api/gia-ca-phe + pepper upstream + gold/fx upstream + durian upstream",
-  "sourceUpdatedAt": "2026-12-24T15:40:00.000Z",
+  "sourceUpdatedAt": "2026-12-24T19:55:00.000Z",
   "ageSeconds": 31007,
   "status": "stale",
   "groups": {
@@ -17,8 +17,8 @@
       "status": "live",
       "source": "pepper upstream",
       "sourceUpdatedAt": "2026-12-24T12:51:00.000Z",
-      "fetchedAt": "2026-12-24T15:47:54.416Z",
-      "ageSeconds": 10614
+      "fetchedAt": "2026-12-24T15:46:07.882Z",
+      "ageSeconds": 10507
     },
     "gold": {
       "status": "live",
@@ -30,9 +30,9 @@
     "durian": {
       "status": "live",
       "source": "durian upstream",
-      "sourceUpdatedAt": "2026-12-24T15:40:00.000Z",
-      "fetchedAt": "2026-12-24T15:47:54.416Z",
-      "ageSeconds": 474
+      "sourceUpdatedAt": "2026-12-24T19:55:00.000Z",
+      "fetchedAt": "2026-12-24T20:10:29.015Z",
+      "ageSeconds": 929
     }
   },
   "data": {
@@ -173,7 +173,7 @@
     },
     "durianPrices": {
       "date": "24/12/2026",
-      "updatedAt": "22:40 24/12",
+      "updatedAt": "02:55 25/12",
       "regions": {
         "daklak": {
           "name": "Đắk Lắk (Tây Nguyên)",
@@ -233,10 +233,10 @@
           },
           "observed": {
             "thai": {
-              "gardenPrice": "106.750",
+              "gardenPrice": "105.750",
               "wholesalePrice": "105.000",
-              "change": "0",
-              "changeType": "flat"
+              "change": "-1.000",
+              "changeType": "down"
             },
             "ri6": {
               "gardenPrice": "60.250",
@@ -304,10 +304,10 @@
           },
           "observed": {
             "thai": {
-              "gardenPrice": "106.750",
+              "gardenPrice": "105.750",
               "wholesalePrice": "108.000",
-              "change": "0",
-              "changeType": "flat"
+              "change": "-1.000",
+              "changeType": "down"
             },
             "ri6": {
               "gardenPrice": "60.250",
@@ -588,10 +588,10 @@
           },
           "observed": {
             "thai": {
-              "gardenPrice": "106.750",
+              "gardenPrice": "105.750",
               "wholesalePrice": "108.000",
-              "change": "0",
-              "changeType": "flat"
+              "change": "-1.000",
+              "changeType": "down"
             },
             "ri6": {
               "gardenPrice": "60.250",
@@ -680,20 +680,20 @@
           "variety": "Dona (Thái)",
           "region": "Đắk Lắk",
           "area": "Tây Nguyên",
-          "gardenPrice": "106.750",
+          "gardenPrice": "105.750",
           "wholesalePrice": "105.000",
-          "change": "0",
-          "changeType": "flat"
+          "change": "-1.000",
+          "changeType": "down"
         },
         {
           "id": "durian-ndv-1",
           "variety": "Dona (Thái)",
           "region": "Tiền Giang",
           "area": "Miền Tây",
-          "gardenPrice": "106.750",
+          "gardenPrice": "105.750",
           "wholesalePrice": "108.000",
-          "change": "0",
-          "changeType": "flat"
+          "change": "-1.000",
+          "changeType": "down"
         },
         {
           "id": "durian-ndv-2",
@@ -750,10 +750,10 @@
           "variety": "Black Thorn",
           "region": "Bình Phước",
           "area": "Đông Nam Bộ",
-          "gardenPrice": "154.000",
+          "gardenPrice": "151.500",
           "wholesalePrice": "260.000",
-          "change": "0",
-          "changeType": "flat"
+          "change": "-2.500",
+          "changeType": "down"
         }
       ]
     }
@@ -763,7 +763,7 @@
     "robusta": "stale",
     "arabica": "stale",
     "durian": "ok",
-    "pepper": "ok",
+    "pepper": "stale",
     "gold": "stale"
   }
 }
