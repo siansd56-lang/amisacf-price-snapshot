@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "fetchedAt": "2026-12-25T05:52:15.921Z",
-  "source": "upstream + coffee futures upstream + durian upstream + gold/fx upstream + pepper upstream",
-  "sourceUpdatedAt": "2026-12-25T05:22:00.000Z",
-  "ageSeconds": 9341,
+  "fetchedAt": "2026-12-25T08:31:33.303Z",
+  "source": "upstream + coffee futures upstream + durian upstream + gold/fx upstream",
+  "sourceUpdatedAt": "2026-12-25T03:30:00.000Z",
+  "ageSeconds": 18900,
   "status": "recent_snapshot",
   "groups": {
     "coffee": {
@@ -17,15 +17,15 @@
       "status": "live",
       "source": "coffee futures upstream",
       "sourceUpdatedAt": "2026-12-25T03:16:37.000Z",
-      "fetchedAt": "2026-12-25T05:52:18.965Z",
-      "ageSeconds": 9341
+      "fetchedAt": "2026-12-25T08:31:37.064Z",
+      "ageSeconds": 18900
     },
     "arabica": {
       "status": "live",
       "source": "coffee futures upstream",
       "sourceUpdatedAt": "2026-12-25T03:16:37.000Z",
-      "fetchedAt": "2026-12-25T05:52:18.965Z",
-      "ageSeconds": 9341
+      "fetchedAt": "2026-12-25T08:31:37.064Z",
+      "ageSeconds": 18900
     },
     "durian": {
       "status": "live",
@@ -40,13 +40,6 @@
       "sourceUpdatedAt": "2026-12-25T02:55:25.000Z",
       "fetchedAt": "2026-12-25T03:47:58.733Z",
       "ageSeconds": 3153
-    },
-    "pepper": {
-      "status": "live",
-      "source": "pepper upstream",
-      "sourceUpdatedAt": "2026-12-25T05:22:00.000Z",
-      "fetchedAt": "2026-12-25T05:52:18.965Z",
-      "ageSeconds": 1818
     }
   },
   "data": {
@@ -858,94 +851,6 @@
         "vcb_inr_sell": 289.21,
         "vcb_inr_transfer": 277.27
       }
-    },
-    "pepperPrices": {
-      "date": "25/12/2026",
-      "updatedAt": "12:22 25/12",
-      "regions": {
-        "gialai": {
-          "name": "Gia Lai",
-          "blackPrice": "131.500",
-          "whitePrice": "---",
-          "change": "500",
-          "changeType": "flat"
-        },
-        "baria": {
-          "name": "Bà Rịa - Vũng Tàu",
-          "blackPrice": "132.500",
-          "whitePrice": "---",
-          "change": "500",
-          "changeType": "flat"
-        },
-        "daklak": {
-          "name": "Đắk Lắk",
-          "blackPrice": "133.000",
-          "whitePrice": "---",
-          "change": "500",
-          "changeType": "flat"
-        },
-        "binhphuoc": {
-          "name": "Bình Phước",
-          "blackPrice": "132.000",
-          "whitePrice": "---",
-          "change": "500",
-          "changeType": "flat"
-        },
-        "daknong": {
-          "name": "Đắk Nông",
-          "blackPrice": "134.000",
-          "whitePrice": "---",
-          "change": "1.000",
-          "changeType": "flat"
-        }
-      },
-      "allProvinces": [
-        {
-          "id": "pepper-gcp-1",
-          "province": "Gia Lai",
-          "area": "Tây Nguyên",
-          "blackPrice": "131.500",
-          "whitePrice": "—",
-          "change": "500",
-          "changeType": "flat"
-        },
-        {
-          "id": "pepper-gcp-2",
-          "province": "Bà Rịa - Vũng Tàu",
-          "area": "Đông Nam Bộ",
-          "blackPrice": "132.500",
-          "whitePrice": "—",
-          "change": "500",
-          "changeType": "flat"
-        },
-        {
-          "id": "pepper-gcp-3",
-          "province": "Đắk Lắk",
-          "area": "Tây Nguyên",
-          "blackPrice": "133.000",
-          "whitePrice": "—",
-          "change": "500",
-          "changeType": "flat"
-        },
-        {
-          "id": "pepper-gcp-4",
-          "province": "Bình Phước",
-          "area": "Đông Nam Bộ",
-          "blackPrice": "132.000",
-          "whitePrice": "—",
-          "change": "500",
-          "changeType": "flat"
-        },
-        {
-          "id": "pepper-gcp-5",
-          "province": "Đắk Nông",
-          "area": "Tây Nguyên",
-          "blackPrice": "134.000",
-          "whitePrice": "—",
-          "change": "1.000",
-          "changeType": "flat"
-        }
-      ]
     }
   },
   "sources": {
@@ -953,7 +858,7 @@
     "robusta": "ok",
     "arabica": "ok",
     "durian": "stale",
-    "pepper": "ok",
+    "pepper": "stale",
     "gold": "stale"
   }
 }
