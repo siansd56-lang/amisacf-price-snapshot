@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "fetchedAt": "2026-12-24T20:10:27.098Z",
+  "fetchedAt": "2026-12-25T02:14:06.944Z",
   "source": "nongdanviet.vn/api/gia-ca-phe + pepper upstream + gold/fx upstream + durian upstream",
-  "sourceUpdatedAt": "2026-12-24T19:55:00.000Z",
+  "sourceUpdatedAt": "2026-12-25T00:56:15.000Z",
   "ageSeconds": 31007,
   "status": "stale",
   "groups": {
@@ -23,16 +23,16 @@
     "gold": {
       "status": "live",
       "source": "gold/fx upstream",
-      "sourceUpdatedAt": "2026-12-24T07:12:07.000Z",
-      "fetchedAt": "2026-12-24T12:23:50.831Z",
-      "ageSeconds": 18703
+      "sourceUpdatedAt": "2026-12-25T00:56:15.000Z",
+      "fetchedAt": "2026-12-25T02:14:11.372Z",
+      "ageSeconds": 4676
     },
     "durian": {
       "status": "live",
       "source": "durian upstream",
-      "sourceUpdatedAt": "2026-12-24T19:55:00.000Z",
-      "fetchedAt": "2026-12-24T20:10:29.015Z",
-      "ageSeconds": 929
+      "sourceUpdatedAt": "2026-12-25T00:37:00.000Z",
+      "fetchedAt": "2026-12-25T02:14:11.372Z",
+      "ageSeconds": 5831
     }
   },
   "data": {
@@ -165,129 +165,113 @@
         "vcb_usd_buy": 25740,
         "vcb_usd_sell": 26150,
         "vcb_usd_transfer": 25770,
-        "time_update": "2026-12-24 14:12:07",
+        "time_update": "2026-12-25 07:56:15",
         "vcb_inr_buy": 0,
-        "vcb_inr_sell": 290.06,
-        "vcb_inr_transfer": 278.08
+        "vcb_inr_sell": 289.99,
+        "vcb_inr_transfer": 278.02
       }
     },
     "durianPrices": {
       "date": "24/12/2026",
-      "updatedAt": "02:55 25/12",
+      "updatedAt": "07:37 25/12",
       "regions": {
         "daklak": {
           "name": "Đắk Lắk (Tây Nguyên)",
           "short": "Đắk Lắk",
-          "displayMode": "market",
           "thai": {
             "a": {
-              "min": 0,
-              "max": 0,
-              "label": "---",
+              "min": 100000,
+              "max": 100000,
+              "label": "100.000",
               "change": "0"
             },
             "b": {
-              "min": 0,
-              "max": 0,
-              "label": "---",
+              "min": 80000,
+              "max": 80000,
+              "label": "80.000",
               "change": "0"
             },
             "xo": {
-              "min": 0,
-              "max": 0,
-              "label": "---",
+              "min": 75000,
+              "max": 75000,
+              "label": "75.000",
               "change": "0"
             },
             "dep": {
-              "min": 0,
-              "max": 0,
-              "label": "---",
+              "min": 80000,
+              "max": 80000,
+              "label": "80.000",
               "change": "0"
             }
           },
           "ri6": {
             "a": {
-              "min": 0,
-              "max": 0,
-              "label": "---",
+              "min": 35000,
+              "max": 35000,
+              "label": "35.000",
               "change": "0"
             },
             "b": {
-              "min": 0,
-              "max": 0,
-              "label": "---",
+              "min": 25000,
+              "max": 25000,
+              "label": "25.000",
               "change": "0"
             },
             "xo": {
-              "min": 0,
-              "max": 0,
-              "label": "---",
+              "min": 25000,
+              "max": 25000,
+              "label": "25.000",
               "change": "0"
             },
             "dep": {
-              "min": 0,
-              "max": 0,
-              "label": "---",
+              "min": 25000,
+              "max": 25000,
+              "label": "25.000",
               "change": "0"
-            }
-          },
-          "observed": {
-            "thai": {
-              "gardenPrice": "105.750",
-              "wholesalePrice": "105.000",
-              "change": "-1.000",
-              "changeType": "down"
-            },
-            "ri6": {
-              "gardenPrice": "60.250",
-              "wholesalePrice": "88.000",
-              "change": "+250",
-              "changeType": "up"
             }
           }
         },
         "tiengiang": {
           "name": "Tiền Giang (Miền Tây)",
           "short": "Tiền Giang",
-          "displayMode": "market",
           "thai": {
             "a": {
-              "min": 0,
-              "max": 0,
-              "label": "---",
-              "change": "0"
+              "min": 125000,
+              "max": 132000,
+              "label": "125.000 – 132.000",
+              "change": "+9.000"
             },
             "b": {
-              "min": 0,
-              "max": 0,
-              "label": "---",
+              "min": 97000,
+              "max": 112000,
+              "label": "97.000 – 112.000",
               "change": "0"
             },
             "xo": {
-              "min": 0,
-              "max": 0,
-              "label": "---",
-              "change": "0"
+              "min": 53000,
+              "max": 56000,
+              "label": "53.000 – 56.000",
+              "change": "-5.000"
             },
             "dep": {
-              "min": 0,
-              "max": 0,
-              "label": "---",
+              "min": 97000,
+              "max": 112000,
+              "label": "97.000 – 112.000",
               "change": "0"
             }
           },
           "ri6": {
             "a": {
-              "min": 0,
-              "max": 0,
-              "label": "---",
-              "change": "0"
+              "min": 81000,
+              "max": 85000,
+              "label": "81.000 – 85.000",
+              "change": "-2.000"
             },
             "b": {
-              "min": 0,
-              "max": 0,
-              "label": "---",
-              "change": "0"
+              "min": 66000,
+              "max": 69000,
+              "label": "66.000 – 69.000",
+              "change": "-2.000"
             },
             "xo": {
               "min": 0,
@@ -296,54 +280,39 @@
               "change": "0"
             },
             "dep": {
-              "min": 0,
-              "max": 0,
-              "label": "---",
-              "change": "0"
-            }
-          },
-          "observed": {
-            "thai": {
-              "gardenPrice": "105.750",
-              "wholesalePrice": "108.000",
-              "change": "-1.000",
-              "changeType": "down"
-            },
-            "ri6": {
-              "gardenPrice": "60.250",
-              "wholesalePrice": "90.000",
-              "change": "+250",
-              "changeType": "up"
+              "min": 66000,
+              "max": 69000,
+              "label": "66.000 – 69.000",
+              "change": "-2.000"
             }
           }
         },
         "lamdong": {
           "name": "Lâm Đồng (Tây Nguyên)",
           "short": "Lâm Đồng",
-          "displayMode": "market",
           "thai": {
             "a": {
-              "min": 0,
-              "max": 0,
-              "label": "---",
+              "min": 91000,
+              "max": 91000,
+              "label": "91.000",
               "change": "0"
             },
             "b": {
-              "min": 0,
-              "max": 0,
-              "label": "---",
+              "min": 71000,
+              "max": 71000,
+              "label": "71.000",
               "change": "0"
             },
             "xo": {
-              "min": 0,
-              "max": 0,
-              "label": "---",
+              "min": 30000,
+              "max": 30000,
+              "label": "30.000",
               "change": "0"
             },
             "dep": {
-              "min": 0,
-              "max": 0,
-              "label": "---",
+              "min": 71000,
+              "max": 71000,
+              "label": "71.000",
               "change": "0"
             }
           },
@@ -371,98 +340,68 @@
               "max": 0,
               "label": "---",
               "change": "0"
-            }
-          },
-          "observed": {
-            "thai": {
-              "gardenPrice": "---",
-              "wholesalePrice": "---",
-              "change": "0",
-              "changeType": "flat"
-            },
-            "ri6": {
-              "gardenPrice": "---",
-              "wholesalePrice": "---",
-              "change": "0",
-              "changeType": "flat"
             }
           }
         },
         "gialai": {
           "name": "Gia Lai (Tây Nguyên)",
           "short": "Gia Lai",
-          "displayMode": "market",
           "thai": {
             "a": {
-              "min": 0,
-              "max": 0,
-              "label": "---",
+              "min": 95000,
+              "max": 95000,
+              "label": "95.000",
               "change": "0"
             },
             "b": {
-              "min": 0,
-              "max": 0,
-              "label": "---",
+              "min": 71000,
+              "max": 75000,
+              "label": "71.000 – 75.000",
               "change": "0"
             },
             "xo": {
-              "min": 0,
-              "max": 0,
-              "label": "---",
+              "min": 80000,
+              "max": 80000,
+              "label": "80.000",
               "change": "0"
             },
             "dep": {
-              "min": 0,
-              "max": 0,
-              "label": "---",
+              "min": 71000,
+              "max": 75000,
+              "label": "71.000 – 75.000",
               "change": "0"
             }
           },
           "ri6": {
             "a": {
-              "min": 0,
-              "max": 0,
-              "label": "---",
+              "min": 35000,
+              "max": 35000,
+              "label": "35.000",
               "change": "0"
             },
             "b": {
-              "min": 0,
-              "max": 0,
-              "label": "---",
+              "min": 20000,
+              "max": 20000,
+              "label": "20.000",
               "change": "0"
             },
             "xo": {
-              "min": 0,
-              "max": 0,
-              "label": "---",
+              "min": 20000,
+              "max": 20000,
+              "label": "20.000",
               "change": "0"
             },
             "dep": {
-              "min": 0,
-              "max": 0,
-              "label": "---",
+              "min": 20000,
+              "max": 20000,
+              "label": "20.000",
               "change": "0"
-            }
-          },
-          "observed": {
-            "thai": {
-              "gardenPrice": "---",
-              "wholesalePrice": "---",
-              "change": "0",
-              "changeType": "flat"
-            },
-            "ri6": {
-              "gardenPrice": "---",
-              "wholesalePrice": "---",
-              "change": "0",
-              "changeType": "flat"
             }
           }
         },
         "binhphuoc": {
           "name": "Bình Phước (Đông Nam Bộ)",
           "short": "Bình Phước",
-          "displayMode": "market",
           "thai": {
             "a": {
               "min": 0,
@@ -513,65 +452,50 @@
               "max": 0,
               "label": "---",
               "change": "0"
-            }
-          },
-          "observed": {
-            "thai": {
-              "gardenPrice": "---",
-              "wholesalePrice": "---",
-              "change": "0",
-              "changeType": "flat"
-            },
-            "ri6": {
-              "gardenPrice": "---",
-              "wholesalePrice": "---",
-              "change": "0",
-              "changeType": "flat"
             }
           }
         },
         "mientay": {
           "name": "Tiền Giang (Miền Tây)",
           "short": "Tiền Giang",
-          "displayMode": "market",
           "thai": {
             "a": {
-              "min": 0,
-              "max": 0,
-              "label": "---",
-              "change": "0"
+              "min": 125000,
+              "max": 132000,
+              "label": "125.000 – 132.000",
+              "change": "+9.000"
             },
             "b": {
-              "min": 0,
-              "max": 0,
-              "label": "---",
+              "min": 97000,
+              "max": 112000,
+              "label": "97.000 – 112.000",
               "change": "0"
             },
             "xo": {
-              "min": 0,
-              "max": 0,
-              "label": "---",
-              "change": "0"
+              "min": 53000,
+              "max": 56000,
+              "label": "53.000 – 56.000",
+              "change": "-5.000"
             },
             "dep": {
-              "min": 0,
-              "max": 0,
-              "label": "---",
+              "min": 97000,
+              "max": 112000,
+              "label": "97.000 – 112.000",
               "change": "0"
             }
           },
           "ri6": {
             "a": {
-              "min": 0,
-              "max": 0,
-              "label": "---",
-              "change": "0"
+              "min": 81000,
+              "max": 85000,
+              "label": "81.000 – 85.000",
+              "change": "-2.000"
             },
             "b": {
-              "min": 0,
-              "max": 0,
-              "label": "---",
-              "change": "0"
+              "min": 66000,
+              "max": 69000,
+              "label": "66.000 – 69.000",
+              "change": "-2.000"
             },
             "xo": {
               "min": 0,
@@ -580,31 +504,16 @@
               "change": "0"
             },
             "dep": {
-              "min": 0,
-              "max": 0,
-              "label": "---",
-              "change": "0"
-            }
-          },
-          "observed": {
-            "thai": {
-              "gardenPrice": "105.750",
-              "wholesalePrice": "108.000",
-              "change": "-1.000",
-              "changeType": "down"
-            },
-            "ri6": {
-              "gardenPrice": "60.250",
-              "wholesalePrice": "90.000",
-              "change": "+250",
-              "changeType": "up"
+              "min": 66000,
+              "max": 69000,
+              "label": "66.000 – 69.000",
+              "change": "-2.000"
             }
           }
         },
         "miendong": {
           "name": "Bình Phước (Đông Nam Bộ)",
           "short": "Bình Phước",
-          "displayMode": "market",
           "thai": {
             "a": {
               "min": 0,
@@ -655,20 +564,6 @@
               "max": 0,
               "label": "---",
               "change": "0"
-            }
-          },
-          "observed": {
-            "thai": {
-              "gardenPrice": "---",
-              "wholesalePrice": "---",
-              "change": "0",
-              "changeType": "flat"
-            },
-            "ri6": {
-              "gardenPrice": "---",
-              "wholesalePrice": "---",
-              "change": "0",
-              "changeType": "flat"
             }
           }
         }
@@ -676,84 +571,389 @@
       "legacyRegionsRemoved": true,
       "allVarieties": [
         {
-          "id": "durian-ndv-0",
-          "variety": "Dona (Thái)",
-          "region": "Đắk Lắk",
-          "area": "Tây Nguyên",
-          "gardenPrice": "105.750",
-          "wholesalePrice": "105.000",
-          "change": "-1.000",
-          "changeType": "down"
-        },
-        {
-          "id": "durian-ndv-1",
-          "variety": "Dona (Thái)",
+          "id": "durian-bgns-1",
+          "rawName": "Sầu Thái loại A – ĐBSCL (đồng/kg)",
+          "variety": "Dona (Thái) loại A",
           "region": "Tiền Giang",
           "area": "Miền Tây",
-          "gardenPrice": "105.750",
-          "wholesalePrice": "108.000",
-          "change": "-1.000",
-          "changeType": "down"
-        },
-        {
-          "id": "durian-ndv-2",
-          "variety": "Ri6",
-          "region": "Đắk Lắk",
-          "area": "Tây Nguyên",
-          "gardenPrice": "60.250",
-          "wholesalePrice": "88.000",
-          "change": "+250",
+          "gardenPrice": "125.000 - 132.000",
+          "wholesalePrice": "---",
+          "change": "+9.000",
           "changeType": "up"
         },
         {
-          "id": "durian-ndv-3",
-          "variety": "Ri6",
+          "id": "durian-bgns-2",
+          "rawName": "Sầu Thái loại B – ĐBSCL (đồng/kg)",
+          "variety": "Dona (Thái) loại B",
           "region": "Tiền Giang",
           "area": "Miền Tây",
-          "gardenPrice": "60.250",
-          "wholesalePrice": "90.000",
-          "change": "+250",
+          "gardenPrice": "97.000 - 112.000",
+          "wholesalePrice": "---",
+          "change": "0",
           "changeType": "up"
         },
         {
-          "id": "durian-ndv-4",
-          "variety": "D158",
-          "region": "Lâm Đồng",
-          "area": "Tây Nguyên",
-          "gardenPrice": "70.000",
-          "wholesalePrice": "80.000",
+          "id": "durian-bgns-3",
+          "rawName": "Sầu Thái loại C – ĐBSCL (đồng/kg)",
+          "variety": "Dona (Thái) loại C",
+          "region": "Tiền Giang",
+          "area": "Miền Tây",
+          "gardenPrice": "45.000 - 50.000",
+          "wholesalePrice": "---",
+          "change": "-15.000",
+          "changeType": "down"
+        },
+        {
+          "id": "durian-bgns-4",
+          "rawName": "Sầu riêng Thái lỗi loại A – ĐBSCL (đồng/kg)",
+          "variety": "Dona (Thái) lỗi loại A",
+          "region": "Tiền Giang",
+          "area": "Miền Tây",
+          "gardenPrice": "100.000 - 105.000",
+          "wholesalePrice": "---",
           "change": "0",
           "changeType": "flat"
         },
         {
-          "id": "durian-ndv-5",
-          "variety": "D158",
-          "region": "Đồng Nai",
-          "area": "Đông Nam Bộ",
-          "gardenPrice": "68.000",
-          "wholesalePrice": "78.000",
+          "id": "durian-bgns-5",
+          "rawName": "Sầu riêng Thái lỗi loại B – ĐBSCL (đồng/kg)",
+          "variety": "Dona (Thái) lỗi loại B",
+          "region": "Tiền Giang",
+          "area": "Miền Tây",
+          "gardenPrice": "70.000",
+          "wholesalePrice": "---",
+          "change": "0",
+          "changeType": "flat"
+        },
+        {
+          "id": "durian-bgns-6",
+          "rawName": "Sầu riêng Thái dạt – ĐBSCL (đồng/kg)",
+          "variety": "Dona (Thái) dạt",
+          "region": "Tiền Giang",
+          "area": "Miền Tây",
+          "gardenPrice": "53.000 - 56.000",
+          "wholesalePrice": "---",
+          "change": "-5.000",
+          "changeType": "down"
+        },
+        {
+          "id": "durian-bgns-7",
+          "rawName": "Sầu riêng Thái hàng kém – ĐBSCL (đồng/kg)",
+          "variety": "Dona (Thái) hàng kém",
+          "region": "Tiền Giang",
+          "area": "Miền Tây",
+          "gardenPrice": "20.000",
+          "wholesalePrice": "---",
+          "change": "0",
+          "changeType": "flat"
+        },
+        {
+          "id": "durian-bgns-8",
+          "rawName": "Sầu riêng Ri6 loại A – ĐBSCL (đồng/kg)",
+          "variety": "Sầu riêng Ri6 loại A",
+          "region": "Tiền Giang",
+          "area": "Miền Tây",
+          "gardenPrice": "81.000 - 85.000",
+          "wholesalePrice": "---",
           "change": "-2.000",
           "changeType": "down"
         },
         {
-          "id": "durian-ndv-6",
-          "variety": "Musang King",
-          "region": "Đắk Lắk",
-          "area": "Tây Nguyên",
-          "gardenPrice": "132.500",
-          "wholesalePrice": "320.000",
-          "change": "-2.500",
+          "id": "durian-bgns-9",
+          "rawName": "Sầu riêng Ri6 loại B – ĐBSCL (đồng/kg)",
+          "variety": "Sầu riêng Ri6 loại B",
+          "region": "Tiền Giang",
+          "area": "Miền Tây",
+          "gardenPrice": "66.000 - 69.000",
+          "wholesalePrice": "---",
+          "change": "-2.000",
           "changeType": "down"
         },
         {
-          "id": "durian-ndv-7",
-          "variety": "Black Thorn",
-          "region": "Bình Phước",
-          "area": "Đông Nam Bộ",
-          "gardenPrice": "151.500",
-          "wholesalePrice": "260.000",
-          "change": "-2.500",
+          "id": "durian-bgns-10",
+          "rawName": "Sầu riêng Ri6 loại C – ĐBSCL (đồng/kg)",
+          "variety": "Sầu riêng Ri6 loại C",
+          "region": "Tiền Giang",
+          "area": "Miền Tây",
+          "gardenPrice": "Thương lượng",
+          "wholesalePrice": "---",
+          "change": "0",
+          "changeType": "flat"
+        },
+        {
+          "id": "durian-bgns-11",
+          "rawName": "Sầu riêng Ri6 hàng dạt – ĐBSCL (đồng/kg)",
+          "variety": "Sầu riêng Ri6 hàng dạt",
+          "region": "Tiền Giang",
+          "area": "Miền Tây",
+          "gardenPrice": "34.000 - 35.000",
+          "wholesalePrice": "---",
+          "change": "0",
+          "changeType": "flat"
+        },
+        {
+          "id": "durian-bgns-12",
+          "rawName": "Sầu riêng Ri6 hàng kém – ĐBSCL (đồng/kg)",
+          "variety": "Sầu riêng Ri6 hàng kém",
+          "region": "Tiền Giang",
+          "area": "Miền Tây",
+          "gardenPrice": "17.000",
+          "wholesalePrice": "---",
+          "change": "0",
+          "changeType": "flat"
+        },
+        {
+          "id": "durian-bgns-13",
+          "rawName": "Sầu riêng Musang King loại A (đồng/kg)",
+          "variety": "Sầu riêng Musang King loại A",
+          "region": "Tây Nguyên",
+          "area": "Tây Nguyên",
+          "gardenPrice": "130.000 - 135.000",
+          "wholesalePrice": "---",
+          "change": "-3.000",
           "changeType": "down"
+        },
+        {
+          "id": "durian-bgns-14",
+          "rawName": "Sầu riêng Musang King loại B (đồng/kg)",
+          "variety": "Sầu riêng Musang King loại B",
+          "region": "Tây Nguyên",
+          "area": "Tây Nguyên",
+          "gardenPrice": "110.000 - 115.000",
+          "wholesalePrice": "---",
+          "change": "-3.000",
+          "changeType": "down"
+        },
+        {
+          "id": "durian-bgns-15",
+          "rawName": "Sầu riêng Black Thorn loại A (đồng/kg)",
+          "variety": "Sầu riêng Black Thorn loại A",
+          "region": "Tây Nguyên",
+          "area": "Tây Nguyên",
+          "gardenPrice": "155.000",
+          "wholesalePrice": "---",
+          "change": "+5.000",
+          "changeType": "up"
+        },
+        {
+          "id": "durian-bgns-16",
+          "rawName": "Sầu riêng Black Thorn loại B (đồng/kg)",
+          "variety": "Sầu riêng Black Thorn loại B",
+          "region": "Tây Nguyên",
+          "area": "Tây Nguyên",
+          "gardenPrice": "127.000 - 135.000",
+          "wholesalePrice": "---",
+          "change": "+2.000",
+          "changeType": "up"
+        },
+        {
+          "id": "durian-bgns-19",
+          "rawName": "Sầu riêng Sáu Hữu (đồng/kg)",
+          "variety": "Sầu riêng Sáu Hữu",
+          "region": "Tây Nguyên",
+          "area": "Tây Nguyên",
+          "gardenPrice": "80.000",
+          "wholesalePrice": "---",
+          "change": "0",
+          "changeType": "flat"
+        },
+        {
+          "id": "durian-bgns-20",
+          "rawName": "Sầu riêng Sáu Hữu loại B (đồng/kg)",
+          "variety": "Sầu riêng Sáu Hữu loại B",
+          "region": "Tây Nguyên",
+          "area": "Tây Nguyên",
+          "gardenPrice": "58.000",
+          "wholesalePrice": "---",
+          "change": "0",
+          "changeType": "flat"
+        },
+        {
+          "id": "durian-bgns-21",
+          "rawName": "Sầu Thái loại A – Đắk Lắk (đồng/kg)",
+          "variety": "Dona (Thái) loại A",
+          "region": "Đắk Lắk",
+          "area": "Tây Nguyên",
+          "gardenPrice": "100.000",
+          "wholesalePrice": "---",
+          "change": "0",
+          "changeType": "flat"
+        },
+        {
+          "id": "durian-bgns-22",
+          "rawName": "Sầu Thái loại B – Đắk Lắk (đồng/kg)",
+          "variety": "Dona (Thái) loại B",
+          "region": "Đắk Lắk",
+          "area": "Tây Nguyên",
+          "gardenPrice": "80.000",
+          "wholesalePrice": "---",
+          "change": "0",
+          "changeType": "flat"
+        },
+        {
+          "id": "durian-bgns-23",
+          "rawName": "Sầu Thái hàng lỗi – Đắk Lắk (đồng/kg)",
+          "variety": "Dona (Thái) hàng lỗi",
+          "region": "Đắk Lắk",
+          "area": "Tây Nguyên",
+          "gardenPrice": "75.000",
+          "wholesalePrice": "---",
+          "change": "0",
+          "changeType": "flat"
+        },
+        {
+          "id": "durian-bgns-24",
+          "rawName": "Sầu Thái dạt – Đắk Lắk (đồng/kg)",
+          "variety": "Dona (Thái) dạt",
+          "region": "Đắk Lắk",
+          "area": "Tây Nguyên",
+          "gardenPrice": "33.000 - 34.000",
+          "wholesalePrice": "---",
+          "change": "0",
+          "changeType": "flat"
+        },
+        {
+          "id": "durian-bgns-25",
+          "rawName": "Sầu Thái hàng kém – Đắk Lắk (đồng/kg)",
+          "variety": "Dona (Thái) hàng kém",
+          "region": "Đắk Lắk",
+          "area": "Tây Nguyên",
+          "gardenPrice": "20.000",
+          "wholesalePrice": "---",
+          "change": "0",
+          "changeType": "flat"
+        },
+        {
+          "id": "durian-bgns-26",
+          "rawName": "Sầu riêng Ri6 loại A – Đắk Lắk (đồng/kg)",
+          "variety": "Sầu riêng Ri6 loại A",
+          "region": "Đắk Lắk",
+          "area": "Tây Nguyên",
+          "gardenPrice": "35.000",
+          "wholesalePrice": "---",
+          "change": "0",
+          "changeType": "flat"
+        },
+        {
+          "id": "durian-bgns-27",
+          "rawName": "Sầu riêng Ri6 loại B – Đắk Lắk (đồng/kg)",
+          "variety": "Sầu riêng Ri6 loại B",
+          "region": "Đắk Lắk",
+          "area": "Tây Nguyên",
+          "gardenPrice": "25.000",
+          "wholesalePrice": "---",
+          "change": "0",
+          "changeType": "flat"
+        },
+        {
+          "id": "durian-bgns-28",
+          "rawName": "Sầu Thái loại A – Gia Lai (đồng/kg)",
+          "variety": "Dona (Thái) loại A",
+          "region": "Gia Lai",
+          "area": "Tây Nguyên",
+          "gardenPrice": "95.000",
+          "wholesalePrice": "---",
+          "change": "0",
+          "changeType": "flat"
+        },
+        {
+          "id": "durian-bgns-29",
+          "rawName": "Sầu Thái loại B – Gia Lai (đồng/kg)",
+          "variety": "Dona (Thái) loại B",
+          "region": "Gia Lai",
+          "area": "Tây Nguyên",
+          "gardenPrice": "71.000 - 75.000",
+          "wholesalePrice": "---",
+          "change": "0",
+          "changeType": "flat"
+        },
+        {
+          "id": "durian-bgns-30",
+          "rawName": "Sầu Thái hàng lỗi – Gia Lai (đồng/kg)",
+          "variety": "Dona (Thái) hàng lỗi",
+          "region": "Gia Lai",
+          "area": "Tây Nguyên",
+          "gardenPrice": "80.000",
+          "wholesalePrice": "---",
+          "change": "0",
+          "changeType": "flat"
+        },
+        {
+          "id": "durian-bgns-31",
+          "rawName": "Sầu riêng Ri6 loại A – Gia Lai (đồng/kg)",
+          "variety": "Sầu riêng Ri6 loại A",
+          "region": "Gia Lai",
+          "area": "Tây Nguyên",
+          "gardenPrice": "35.000",
+          "wholesalePrice": "---",
+          "change": "0",
+          "changeType": "flat"
+        },
+        {
+          "id": "durian-bgns-32",
+          "rawName": "Sầu riêng Ri6 loại B – Gia Lai (đồng/kg)",
+          "variety": "Sầu riêng Ri6 loại B",
+          "region": "Gia Lai",
+          "area": "Tây Nguyên",
+          "gardenPrice": "20.000",
+          "wholesalePrice": "---",
+          "change": "0",
+          "changeType": "flat"
+        },
+        {
+          "id": "durian-bgns-33",
+          "rawName": "Sầu Thái loại A – Lâm Đồng (đồng/kg)",
+          "variety": "Dona (Thái) loại A",
+          "region": "Lâm Đồng",
+          "area": "Tây Nguyên",
+          "gardenPrice": "91.000",
+          "wholesalePrice": "---",
+          "change": "0",
+          "changeType": "flat"
+        },
+        {
+          "id": "durian-bgns-34",
+          "rawName": "Sầu Thái loại B – Lâm Đồng (đồng/kg)",
+          "variety": "Dona (Thái) loại B",
+          "region": "Lâm Đồng",
+          "area": "Tây Nguyên",
+          "gardenPrice": "71.000",
+          "wholesalePrice": "---",
+          "change": "0",
+          "changeType": "flat"
+        },
+        {
+          "id": "durian-bgns-35",
+          "rawName": "Sầu Thái hàng lỗi loại A – Lâm Đồng (đồng/kg)",
+          "variety": "Dona (Thái) hàng lỗi loại A",
+          "region": "Lâm Đồng",
+          "area": "Tây Nguyên",
+          "gardenPrice": "73.000",
+          "wholesalePrice": "---",
+          "change": "0",
+          "changeType": "flat"
+        },
+        {
+          "id": "durian-bgns-36",
+          "rawName": "Sầu Thái dạt – Lâm Đồng (đồng/kg)",
+          "variety": "Dona (Thái) dạt",
+          "region": "Lâm Đồng",
+          "area": "Tây Nguyên",
+          "gardenPrice": "30.000",
+          "wholesalePrice": "---",
+          "change": "0",
+          "changeType": "flat"
+        },
+        {
+          "id": "durian-bgns-37",
+          "rawName": "Sầu Thái hàng kém – Lâm Đồng (đồng/kg)",
+          "variety": "Dona (Thái) hàng kém",
+          "region": "Lâm Đồng",
+          "area": "Tây Nguyên",
+          "gardenPrice": "18.000",
+          "wholesalePrice": "---",
+          "change": "0",
+          "changeType": "flat"
         }
       ]
     }
@@ -764,6 +964,6 @@
     "arabica": "stale",
     "durian": "ok",
     "pepper": "stale",
-    "gold": "stale"
+    "gold": "ok"
   }
 }
