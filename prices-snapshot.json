@@ -1,86 +1,83 @@
 {
   "schemaVersion": 1,
-  "fetchedAt": "2026-12-25T08:31:33.303Z",
+  "fetchedAt": "2026-12-26T03:15:49.759Z",
   "source": "upstream + coffee futures upstream + durian upstream + gold/fx upstream",
-  "sourceUpdatedAt": "2026-12-25T03:30:00.000Z",
-  "ageSeconds": 18900,
-  "status": "recent_snapshot",
+  "sourceUpdatedAt": "2026-12-26T02:51:11.000Z",
+  "ageSeconds": 87636,
+  "status": "stale",
   "groups": {
     "coffee": {
       "status": "live",
       "source": "upstream",
-      "sourceUpdatedAt": "2026-12-25T03:16:37.000Z",
-      "fetchedAt": "2026-12-25T03:47:58.733Z",
-      "ageSeconds": 1881
+      "sourceUpdatedAt": "2026-12-26T02:51:11.000Z",
+      "fetchedAt": "2026-12-26T03:16:01.551Z",
+      "ageSeconds": 1490
     },
     "robusta": {
       "status": "live",
       "source": "coffee futures upstream",
-      "sourceUpdatedAt": "2026-12-25T03:16:37.000Z",
-      "fetchedAt": "2026-12-25T08:31:37.064Z",
-      "ageSeconds": 18900
+      "sourceUpdatedAt": "2026-12-26T02:51:11.000Z",
+      "fetchedAt": "2026-12-26T03:16:01.551Z",
+      "ageSeconds": 1490
     },
     "arabica": {
       "status": "live",
       "source": "coffee futures upstream",
-      "sourceUpdatedAt": "2026-12-25T03:16:37.000Z",
-      "fetchedAt": "2026-12-25T08:31:37.064Z",
-      "ageSeconds": 18900
+      "sourceUpdatedAt": "2026-12-26T02:51:11.000Z",
+      "fetchedAt": "2026-12-26T03:16:01.551Z",
+      "ageSeconds": 1490
     },
     "durian": {
-      "status": "live",
+      "status": "snapshot",
       "source": "durian upstream",
       "sourceUpdatedAt": "2026-12-25T03:30:00.000Z",
       "fetchedAt": "2026-12-25T03:47:58.733Z",
-      "ageSeconds": 1078
+      "ageSeconds": 85561
     },
     "gold": {
-      "status": "live",
+      "status": "snapshot",
       "source": "gold/fx upstream",
       "sourceUpdatedAt": "2026-12-25T02:55:25.000Z",
       "fetchedAt": "2026-12-25T03:47:58.733Z",
-      "ageSeconds": 3153
+      "ageSeconds": 87636
     }
   },
   "data": {
     "domestic": [
       {
+        "name": "Tây Nguyên",
+        "price": "74.600 – 75.000",
+        "change": "+1.000",
+        "changeType": "up",
+        "note": "Vùng nguyên liệu Tây Nguyên"
+      },
+      {
         "name": "Đắk Lắk",
-        "price": "75,000",
+        "price": "75.000",
         "change": "+800",
+        "changeType": "up",
         "note": "Cư M'gar, Ea H'leo, Buôn Hồ"
       },
       {
-        "name": "Lâm Đồng",
-        "price": "74,600",
-        "change": "+1,000",
-        "note": "Bảo Lộc, Di Linh, Lâm Hà"
-      },
-      {
         "name": "Gia Lai",
-        "price": "74,800",
+        "price": "74.800",
         "change": "+800",
+        "changeType": "up",
         "note": "Chư Prông, Pleiku, Ia Grai"
       },
       {
         "name": "Đắk Nông",
-        "price": "75,000",
+        "price": "75.000",
         "change": "+700",
+        "changeType": "up",
         "note": "Gia Nghĩa, Đắk R'lấp"
       },
       {
-        "name": "Kon Tum",
-        "price": "75.000",
-        "change": "+800",
+        "name": "Lâm Đồng",
+        "price": "74.600",
+        "change": "+1.000",
         "changeType": "up",
-        "note": "Đăk Hà, Ngọc Hồi, TP. Kon Tum"
-      },
-      {
-        "name": "Bình Phước",
-        "price": "75.000",
-        "change": "+800",
-        "changeType": "up",
-        "note": "Bù Đăng, Đồng Phú, Bình Long"
+        "note": "Bảo Lộc, Di Linh, Lâm Hà"
       },
       {
         "name": "Hồ tiêu",
@@ -245,11 +242,11 @@
       }
     ],
     "meta": {
-      "date": "25/12/2026",
-      "time": "10:16",
-      "average": "74,900",
-      "change": "0",
-      "title": "Giá cà phê hôm nay ngày 25/12/2026"
+      "date": "26/12/2026",
+      "time": "09:51",
+      "average": "74.600 – 7.460.075.000",
+      "change": "+1.000",
+      "title": "Giá cà phê hôm nay ngày 26/12/2026"
     },
     "durianPrices": {
       "date": "25/12/2026",
@@ -854,7 +851,7 @@
     }
   },
   "sources": {
-    "coffee": "stale",
+    "coffee": "ok",
     "robusta": "ok",
     "arabica": "ok",
     "durian": "stale",
