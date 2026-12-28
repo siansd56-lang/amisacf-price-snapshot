@@ -1,93 +1,82 @@
 {
   "schemaVersion": 1,
-  "fetchedAt": "2026-12-28T00:57:48.484Z",
+  "fetchedAt": "2026-12-28T07:49:01.735Z",
   "source": "upstream + coffee futures upstream + durian upstream + gold/fx upstream",
-  "sourceUpdatedAt": "2026-12-28T00:42:00.000Z",
-  "ageSeconds": 252146,
+  "sourceUpdatedAt": "2026-12-28T07:02:36.000Z",
+  "ageSeconds": 276820,
   "status": "stale",
   "groups": {
     "coffee": {
       "status": "live",
       "source": "upstream",
-      "sourceUpdatedAt": "2026-12-28T00:39:43.000Z",
-      "fetchedAt": "2026-12-28T00:57:51.448Z",
-      "ageSeconds": 1088
+      "sourceUpdatedAt": "2026-12-28T07:02:36.000Z",
+      "fetchedAt": "2026-12-28T07:49:05.387Z",
+      "ageSeconds": 2789
     },
     "robusta": {
       "status": "live",
       "source": "coffee futures upstream",
-      "sourceUpdatedAt": "2026-12-28T00:39:43.000Z",
-      "fetchedAt": "2026-12-28T00:57:51.448Z",
-      "ageSeconds": 1088
+      "sourceUpdatedAt": "2026-12-28T07:02:36.000Z",
+      "fetchedAt": "2026-12-28T07:49:05.387Z",
+      "ageSeconds": 2789
     },
     "arabica": {
       "status": "live",
       "source": "coffee futures upstream",
-      "sourceUpdatedAt": "2026-12-28T00:39:43.000Z",
-      "fetchedAt": "2026-12-28T00:57:51.448Z",
-      "ageSeconds": 1088
+      "sourceUpdatedAt": "2026-12-28T07:02:36.000Z",
+      "fetchedAt": "2026-12-28T07:49:05.387Z",
+      "ageSeconds": 2789
     },
     "durian": {
-      "status": "live",
+      "status": "snapshot",
       "source": "durian upstream",
       "sourceUpdatedAt": "2026-12-28T00:42:00.000Z",
       "fetchedAt": "2026-12-28T00:57:51.448Z",
-      "ageSeconds": 951
+      "ageSeconds": 25625
     },
     "gold": {
       "status": "snapshot",
       "source": "gold/fx upstream",
       "sourceUpdatedAt": "2026-12-25T02:55:25.000Z",
       "fetchedAt": "2026-12-25T03:47:58.733Z",
-      "ageSeconds": 252146
+      "ageSeconds": 276820
     }
   },
   "data": {
     "domestic": [
       {
-        "name": "Tây Nguyên",
-        "price": "74.600 – 75.000",
-        "change": "0",
-        "changeType": "flat",
-        "note": "Vùng nguyên liệu Tây Nguyên"
-      },
-      {
         "name": "Đắk Lắk",
-        "price": "75.000",
-        "change": "0",
-        "changeType": "flat",
+        "price": "74,600",
+        "change": "-400",
         "note": "Cư M'gar, Ea H'leo, Buôn Hồ"
       },
       {
+        "name": "Lâm Đồng",
+        "price": "74,300",
+        "change": "-300",
+        "note": "Bảo Lộc, Di Linh, Lâm Hà"
+      },
+      {
         "name": "Gia Lai",
-        "price": "74.800",
-        "change": "0",
-        "changeType": "flat",
+        "price": "74,600",
+        "change": "-200",
         "note": "Chư Prông, Pleiku, Ia Grai"
       },
       {
         "name": "Đắk Nông",
-        "price": "75.000",
-        "change": "0",
-        "changeType": "flat",
+        "price": "75,000",
+        "change": "",
         "note": "Gia Nghĩa, Đắk R'lấp"
-      },
-      {
-        "name": "Lâm Đồng",
-        "price": "74.600",
-        "change": "0",
-        "changeType": "flat",
-        "note": "Bảo Lộc, Di Linh, Lâm Hà"
       },
       {
         "name": "Hồ tiêu",
         "price": "133,000",
-        "change": "+500",
+        "change": "",
         "note": "Gia Lai, Đắk Lắk (tiêu đen)"
       },
       {
         "name": "Tỷ giá USD/VND",
-        "price": "25,670",
+        "price": "25,680",
         "change": "",
         "note": "Vietcombank Tỷ giá trung tâm"
       }
@@ -123,14 +112,14 @@
       },
       {
         "month": "05/27",
-        "last": "2,865",
-        "change": "30",
-        "pctChange": "1.06%",
+        "last": "2,864",
+        "change": "29",
+        "pctChange": "1.02%",
         "high": "2,877",
         "highDiff": "42",
         "low": "2,822",
         "lowDiff": "-13",
-        "volume": "2,475",
+        "volume": "2,472",
         "open": "2,826",
         "prev": "2,835",
         "openInterest": "28,188"
@@ -243,9 +232,9 @@
     ],
     "meta": {
       "date": "28/12/2026",
-      "time": "07:39",
-      "average": "74.600 – 7.460.075.000",
-      "change": "0",
+      "time": "14:02",
+      "average": "74.300 – 75.000",
+      "change": "-400",
       "title": "Giá cà phê hôm nay ngày 28/12/2026"
     },
     "durianPrices": {
@@ -1054,7 +1043,7 @@
     "coffee": "ok",
     "robusta": "ok",
     "arabica": "ok",
-    "durian": "ok",
+    "durian": "stale",
     "pepper": "stale",
     "gold": "stale"
   }
