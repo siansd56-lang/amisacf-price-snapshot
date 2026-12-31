@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "changedGroups": [
-    "coffee",
     "durian",
+    "coffee",
     "pepper"
   ]
 }
