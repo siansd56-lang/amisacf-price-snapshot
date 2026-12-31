@@ -1,52 +1,52 @@
 {
   "schemaVersion": 1,
-  "fetchedAt": "2026-12-31T08:58:18.372Z",
+  "fetchedAt": "2026-12-31T09:08:22.255Z",
   "source": "upstream + coffee futures upstream + durian upstream + gold/fx upstream + pepper upstream",
-  "sourceUpdatedAt": "2026-12-31T06:59:37.000Z",
-  "ageSeconds": 27322,
+  "sourceUpdatedAt": "2026-12-31T08:40:55.000Z",
+  "ageSeconds": 27926,
   "status": "recent_snapshot",
   "groups": {
     "coffee": {
       "status": "live",
       "source": "upstream",
       "sourceUpdatedAt": "2026-12-31T02:55:40.000Z",
-      "fetchedAt": "2026-12-31T08:58:22.413Z",
-      "ageSeconds": 21762
+      "fetchedAt": "2026-12-31T09:08:26.741Z",
+      "ageSeconds": 22366
     },
     "robusta": {
       "status": "live",
       "source": "coffee futures upstream",
       "sourceUpdatedAt": "2026-12-31T02:55:40.000Z",
-      "fetchedAt": "2026-12-31T08:58:22.413Z",
-      "ageSeconds": 21762
+      "fetchedAt": "2026-12-31T09:08:26.741Z",
+      "ageSeconds": 22366
     },
     "arabica": {
       "status": "live",
       "source": "coffee futures upstream",
       "sourceUpdatedAt": "2026-12-31T02:55:40.000Z",
-      "fetchedAt": "2026-12-31T08:58:22.413Z",
-      "ageSeconds": 21762
+      "fetchedAt": "2026-12-31T09:08:26.741Z",
+      "ageSeconds": 22366
     },
     "durian": {
       "status": "live",
       "source": "durian upstream",
       "sourceUpdatedAt": "2026-12-31T01:23:00.000Z",
-      "fetchedAt": "2026-12-31T08:58:22.413Z",
-      "ageSeconds": 27322
+      "fetchedAt": "2026-12-31T09:08:26.741Z",
+      "ageSeconds": 27926
     },
     "gold": {
       "status": "live",
       "source": "gold/fx upstream",
-      "sourceUpdatedAt": "2026-12-31T06:59:37.000Z",
-      "fetchedAt": "2026-12-31T08:58:22.413Z",
-      "ageSeconds": 7125
+      "sourceUpdatedAt": "2026-12-31T08:40:55.000Z",
+      "fetchedAt": "2026-12-31T09:08:26.741Z",
+      "ageSeconds": 1651
     },
     "pepper": {
       "status": "live",
       "source": "pepper upstream",
       "sourceUpdatedAt": "2026-12-31T02:56:00.000Z",
-      "fetchedAt": "2026-12-31T08:58:22.413Z",
-      "ageSeconds": 21742
+      "fetchedAt": "2026-12-31T09:08:26.741Z",
+      "ageSeconds": 22346
     }
   },
   "data": {
@@ -1036,13 +1036,13 @@
         "sjc_sell": "133,100"
       },
       "usd_rate": {
-        "vcb_usd_buy": 25770,
-        "vcb_usd_sell": 26180,
-        "vcb_usd_transfer": 25800,
-        "time_update": "2026-12-31 13:59:37",
+        "vcb_usd_buy": 25790,
+        "vcb_usd_sell": 26200,
+        "vcb_usd_transfer": 25820,
+        "time_update": "2026-12-31 15:40:55",
         "vcb_inr_buy": 0,
-        "vcb_inr_sell": 287.52,
-        "vcb_inr_transfer": 275.65
+        "vcb_inr_sell": 287.81,
+        "vcb_inr_transfer": 275.93
       }
     },
     "pepperPrices": {
