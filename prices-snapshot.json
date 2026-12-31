@@ -1,52 +1,52 @@
 {
   "schemaVersion": 1,
-  "fetchedAt": "2026-12-31T03:47:26.164Z",
+  "fetchedAt": "2026-12-31T06:06:44.158Z",
   "source": "upstream + coffee futures upstream + durian upstream + gold/fx upstream + pepper upstream",
-  "sourceUpdatedAt": "2026-12-31T02:59:24.000Z",
-  "ageSeconds": 8673,
+  "sourceUpdatedAt": "2026-12-31T03:50:56.000Z",
+  "ageSeconds": 17028,
   "status": "recent_snapshot",
   "groups": {
     "coffee": {
       "status": "live",
       "source": "upstream",
       "sourceUpdatedAt": "2026-12-31T02:55:40.000Z",
-      "fetchedAt": "2026-12-31T03:47:33.265Z",
-      "ageSeconds": 3113
+      "fetchedAt": "2026-12-31T06:06:48.167Z",
+      "ageSeconds": 11468
     },
     "robusta": {
       "status": "live",
       "source": "coffee futures upstream",
       "sourceUpdatedAt": "2026-12-31T02:55:40.000Z",
-      "fetchedAt": "2026-12-31T03:47:33.265Z",
-      "ageSeconds": 3113
+      "fetchedAt": "2026-12-31T06:06:48.167Z",
+      "ageSeconds": 11468
     },
     "arabica": {
       "status": "live",
       "source": "coffee futures upstream",
       "sourceUpdatedAt": "2026-12-31T02:55:40.000Z",
-      "fetchedAt": "2026-12-31T03:47:33.265Z",
-      "ageSeconds": 3113
+      "fetchedAt": "2026-12-31T06:06:48.167Z",
+      "ageSeconds": 11468
     },
     "durian": {
       "status": "live",
       "source": "durian upstream",
       "sourceUpdatedAt": "2026-12-31T01:23:00.000Z",
-      "fetchedAt": "2026-12-31T03:47:33.265Z",
-      "ageSeconds": 8673
+      "fetchedAt": "2026-12-31T06:06:48.167Z",
+      "ageSeconds": 17028
     },
     "gold": {
       "status": "live",
       "source": "gold/fx upstream",
-      "sourceUpdatedAt": "2026-12-31T02:59:24.000Z",
-      "fetchedAt": "2026-12-31T03:47:33.265Z",
-      "ageSeconds": 2889
+      "sourceUpdatedAt": "2026-12-31T03:50:56.000Z",
+      "fetchedAt": "2026-12-31T06:06:48.167Z",
+      "ageSeconds": 8152
     },
     "pepper": {
       "status": "live",
       "source": "pepper upstream",
-      "sourceUpdatedAt": "2026-12-31T01:23:00.000Z",
-      "fetchedAt": "2026-12-31T03:47:33.265Z",
-      "ageSeconds": 8673
+      "sourceUpdatedAt": "2026-12-31T02:56:00.000Z",
+      "fetchedAt": "2026-12-31T06:06:48.167Z",
+      "ageSeconds": 11448
     }
   },
   "data": {
@@ -1036,84 +1036,84 @@
         "sjc_sell": "133,100"
       },
       "usd_rate": {
-        "vcb_usd_buy": 25810,
-        "vcb_usd_sell": 26220,
-        "vcb_usd_transfer": 25840,
-        "time_update": "2026-12-31 09:59:24",
+        "vcb_usd_buy": 25790,
+        "vcb_usd_sell": 26200,
+        "vcb_usd_transfer": 25820,
+        "time_update": "2026-12-31 10:50:56",
         "vcb_inr_buy": 0,
-        "vcb_inr_sell": 288.18,
-        "vcb_inr_transfer": 276.28
+        "vcb_inr_sell": 287.95,
+        "vcb_inr_transfer": 276.07
       }
     },
     "pepperPrices": {
       "date": "31/12/2026",
-      "updatedAt": "08:23 31/12",
+      "updatedAt": "09:56 31/12",
       "regions": {
-        "daklak": {
-          "name": "Đắk Lắk",
-          "blackPrice": "136.000",
-          "whitePrice": "---",
-          "change": "+2.500",
-          "changeType": "up"
-        },
         "gialai": {
           "name": "Gia Lai",
-          "blackPrice": "134.000",
+          "blackPrice": "132.500",
           "whitePrice": "---",
-          "change": "+2.000",
-          "changeType": "up"
+          "change": "-1.500",
+          "changeType": "down"
+        },
+        "daklak": {
+          "name": "Đắk Lắk",
+          "blackPrice": "134.500",
+          "whitePrice": "---",
+          "change": "-1.500",
+          "changeType": "down"
         },
         "binhphuoc": {
-          "name": "Bình Phước (Đồng Nai)",
+          "name": "Bình Phước",
+          "blackPrice": "132.500",
+          "whitePrice": "---",
+          "change": "-1.500",
+          "changeType": "down"
+        },
+        "daknong": {
+          "name": "Đắk Nông",
           "blackPrice": "134.000",
           "whitePrice": "---",
-          "change": "+1.500",
-          "changeType": "up"
-        },
-        "lamdong": {
-          "name": "Lâm Đồng",
-          "blackPrice": "135.500",
-          "whitePrice": "---",
-          "change": "+1.500",
-          "changeType": "up"
+          "change": "-1.500",
+          "changeType": "down"
         }
       },
       "allProvinces": [
         {
-          "id": "pepper-bgns-0",
-          "province": "Đắk Lắk",
-          "area": "Tây Nguyên",
-          "blackPrice": "136.000",
-          "whitePrice": "—",
-          "change": "+2.500",
-          "changeType": "up"
-        },
-        {
-          "id": "pepper-bgns-1",
+          "id": "pepper-gt-1",
           "province": "Gia Lai",
           "area": "Tây Nguyên",
-          "blackPrice": "134.000",
+          "blackPrice": "132.500",
           "whitePrice": "—",
-          "change": "+2.000",
-          "changeType": "up"
+          "change": "-1.500",
+          "changeType": "down"
         },
         {
-          "id": "pepper-bgns-2",
-          "province": "Bình Phước (Đồng Nai)",
-          "area": "Đông Nam Bộ",
-          "blackPrice": "134.000",
-          "whitePrice": "—",
-          "change": "+1.500",
-          "changeType": "up"
-        },
-        {
-          "id": "pepper-bgns-3",
-          "province": "Lâm Đồng",
+          "id": "pepper-gt-3",
+          "province": "Đắk Lắk",
           "area": "Tây Nguyên",
-          "blackPrice": "135.500",
+          "blackPrice": "134.500",
           "whitePrice": "—",
-          "change": "+1.500",
-          "changeType": "up"
+          "change": "-1.500",
+          "changeType": "down"
+        },
+        {
+          "id": "pepper-gt-4",
+          "province": "Bình Phước",
+          "area": "Đông Nam Bộ",
+          "blackPrice": "132.500",
+          "whitePrice": "—",
+          "change": "-1.500",
+          "changeType": "down"
+        },
+        {
+          "id": "pepper-gt-5",
+          "province": "Đắk Nông",
+          "area": "Tây Nguyên",
+          "blackPrice": "134.000",
+          "whitePrice": "—",
+          "change": "-1.500",
+          "changeType": "down"
         }
       ]
     }
