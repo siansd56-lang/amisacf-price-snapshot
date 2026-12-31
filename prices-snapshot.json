@@ -1,52 +1,52 @@
 {
   "schemaVersion": 1,
-  "fetchedAt": "2026-12-31T14:38:16.551Z",
+  "fetchedAt": "2026-12-31T14:48:16.232Z",
   "source": "upstream + coffee futures upstream + durian upstream + gold/fx upstream + pepper upstream",
   "sourceUpdatedAt": "2026-12-31T10:35:00.000Z",
-  "ageSeconds": 47720,
+  "ageSeconds": 48320,
   "status": "recent_snapshot",
   "groups": {
     "coffee": {
       "status": "live",
       "source": "upstream",
       "sourceUpdatedAt": "2026-12-31T02:55:40.000Z",
-      "fetchedAt": "2026-12-31T14:38:20.333Z",
-      "ageSeconds": 42160
+      "fetchedAt": "2026-12-31T14:48:20.210Z",
+      "ageSeconds": 42760
     },
     "robusta": {
       "status": "live",
       "source": "coffee futures upstream",
       "sourceUpdatedAt": "2026-12-31T02:55:40.000Z",
-      "fetchedAt": "2026-12-31T14:38:20.333Z",
-      "ageSeconds": 42160
+      "fetchedAt": "2026-12-31T14:48:20.210Z",
+      "ageSeconds": 42760
     },
     "arabica": {
       "status": "live",
       "source": "coffee futures upstream",
       "sourceUpdatedAt": "2026-12-31T02:55:40.000Z",
-      "fetchedAt": "2026-12-31T14:38:20.333Z",
-      "ageSeconds": 42160
+      "fetchedAt": "2026-12-31T14:48:20.210Z",
+      "ageSeconds": 42760
     },
     "durian": {
       "status": "live",
       "source": "durian upstream",
       "sourceUpdatedAt": "2026-12-31T01:23:00.000Z",
-      "fetchedAt": "2026-12-31T14:38:20.333Z",
-      "ageSeconds": 47720
+      "fetchedAt": "2026-12-31T14:48:20.210Z",
+      "ageSeconds": 48320
     },
     "gold": {
       "status": "live",
       "source": "gold/fx upstream",
       "sourceUpdatedAt": "2026-12-31T08:40:55.000Z",
-      "fetchedAt": "2026-12-31T14:38:20.333Z",
-      "ageSeconds": 21445
+      "fetchedAt": "2026-12-31T14:48:20.210Z",
+      "ageSeconds": 22045
     },
     "pepper": {
       "status": "live",
       "source": "pepper upstream",
       "sourceUpdatedAt": "2026-12-31T10:35:00.000Z",
-      "fetchedAt": "2026-12-31T14:38:20.333Z",
-      "ageSeconds": 14600
+      "fetchedAt": "2026-12-31T14:48:20.210Z",
+      "ageSeconds": 15200
     }
   },
   "data": {
@@ -711,8 +711,8 @@
         },
         {
           "id": "durian-bgns-7",
-          "rawName": "Sầu riêng Thái hàng kém ��� ĐBSCL (đồng/kg)",
-          "variety": "Dona (Thái) hàng kém ��� ĐBSCL",
+          "rawName": "Sầu riêng Thái hàng kém – ĐBSCL (đồng/kg)",
+          "variety": "Dona (Thái) hàng kém",
           "region": "Tiền Giang",
           "area": "Miền Tây",
           "gardenPrice": "20.000",
