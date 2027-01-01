@@ -1,79 +1,90 @@
 {
   "schemaVersion": 1,
-  "fetchedAt": "2026-12-31T16:58:12.840Z",
+  "fetchedAt": "2027-01-01T01:18:12.407Z",
   "source": "upstream + coffee futures upstream + durian upstream + gold/fx upstream + pepper upstream",
-  "sourceUpdatedAt": "2026-12-31T10:35:00.000Z",
-  "ageSeconds": 56116,
-  "status": "recent_snapshot",
+  "sourceUpdatedAt": "2027-01-01T01:15:39.000Z",
+  "ageSeconds": 86116,
+  "status": "stale",
   "groups": {
     "coffee": {
       "status": "live",
       "source": "upstream",
-      "sourceUpdatedAt": "2026-12-31T02:55:40.000Z",
-      "fetchedAt": "2026-12-31T16:58:16.333Z",
-      "ageSeconds": 50556
+      "sourceUpdatedAt": "2027-01-01T01:15:39.000Z",
+      "fetchedAt": "2027-01-01T01:18:16.306Z",
+      "ageSeconds": 157
     },
     "robusta": {
       "status": "live",
       "source": "coffee futures upstream",
-      "sourceUpdatedAt": "2026-12-31T02:55:40.000Z",
-      "fetchedAt": "2026-12-31T16:58:16.333Z",
-      "ageSeconds": 50556
+      "sourceUpdatedAt": "2027-01-01T01:15:39.000Z",
+      "fetchedAt": "2027-01-01T01:18:16.306Z",
+      "ageSeconds": 157
     },
     "arabica": {
       "status": "live",
       "source": "coffee futures upstream",
-      "sourceUpdatedAt": "2026-12-31T02:55:40.000Z",
-      "fetchedAt": "2026-12-31T16:58:16.333Z",
-      "ageSeconds": 50556
+      "sourceUpdatedAt": "2027-01-01T01:15:39.000Z",
+      "fetchedAt": "2027-01-01T01:18:16.306Z",
+      "ageSeconds": 157
     },
     "durian": {
-      "status": "live",
+      "status": "snapshot",
       "source": "durian upstream",
       "sourceUpdatedAt": "2026-12-31T01:23:00.000Z",
       "fetchedAt": "2026-12-31T16:58:16.333Z",
-      "ageSeconds": 56116
+      "ageSeconds": 86116
     },
     "gold": {
-      "status": "live",
+      "status": "snapshot",
       "source": "gold/fx upstream",
       "sourceUpdatedAt": "2026-12-31T08:40:55.000Z",
       "fetchedAt": "2026-12-31T16:58:16.333Z",
-      "ageSeconds": 29841
+      "ageSeconds": 59841
     },
     "pepper": {
-      "status": "live",
+      "status": "snapshot",
       "source": "pepper upstream",
       "sourceUpdatedAt": "2026-12-31T10:35:00.000Z",
       "fetchedAt": "2026-12-31T16:58:16.333Z",
-      "ageSeconds": 22996
+      "ageSeconds": 52996
     }
   },
   "data": {
     "domestic": [
       {
+        "name": "Tây Nguyên",
+        "price": "73.200 – 73.500",
+        "change": "-300",
+        "changeType": "down",
+        "note": "Vùng nguyên liệu Tây Nguyên"
+      },
+      {
         "name": "Đắk Lắk",
-        "price": "73,400",
+        "price": "73.400",
         "change": "-600",
+        "changeType": "down",
         "note": "Cư M'gar, Ea H'leo, Buôn Hồ"
       },
       {
-        "name": "Lâm Đồng",
-        "price": "73,200",
-        "change": "-300",
-        "note": "Bảo Lộc, Di Linh, Lâm Hà"
-      },
-      {
         "name": "Gia Lai",
-        "price": "73,400",
+        "price": "73.400",
         "change": "-600",
+        "changeType": "down",
         "note": "Chư Prông, Pleiku, Ia Grai"
       },
       {
         "name": "Đắk Nông",
-        "price": "73,500",
+        "price": "73.500",
         "change": "-500",
+        "changeType": "down",
         "note": "Gia Nghĩa, Đắk R'lấp"
+      },
+      {
+        "name": "Lâm Đồng",
+        "price": "73.200",
+        "change": "-300",
+        "changeType": "down",
+        "note": "Bảo Lộc, Di Linh, Lâm Hà"
       },
       {
         "name": "Hồ tiêu",
@@ -238,11 +249,11 @@
       }
     ],
     "meta": {
-      "date": "31/12/2026",
-      "time": "09:55",
-      "average": "73.200 – 73.500",
-      "change": "-600",
-      "title": "Giá cà phê hôm nay ngày 31/12/2026"
+      "date": "01/01/2027",
+      "time": "08:15",
+      "average": "73.200 – 7.320.073.500",
+      "change": "-300",
+      "title": "Giá cà phê hôm nay ngày 01/01/2027"
     },
     "durianPrices": {
       "date": "31/12/2026",
@@ -1138,8 +1149,8 @@
     "coffee": "ok",
     "robusta": "ok",
     "arabica": "ok",
-    "durian": "ok",
-    "pepper": "ok",
-    "gold": "ok"
+    "durian": "stale",
+    "pepper": "stale",
+    "gold": "stale"
   }
 }

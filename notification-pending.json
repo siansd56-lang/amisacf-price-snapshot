@@ -1,4 +1,6 @@
 {
   "schemaVersion": 1,
-  "changedGroups": []
+  "changedGroups": [
+    "coffee"
+  ]
 }
