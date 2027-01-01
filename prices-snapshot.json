@@ -1,52 +1,52 @@
 {
   "schemaVersion": 1,
-  "fetchedAt": "2027-01-01T14:48:13.187Z",
+  "fetchedAt": "2027-01-01T14:58:12.846Z",
   "source": "upstream + coffee futures upstream + durian upstream + gold/fx upstream + pepper upstream",
   "sourceUpdatedAt": "2027-01-01T03:48:49.000Z",
-  "ageSeconds": 134720,
+  "ageSeconds": 135317,
   "status": "stale",
   "groups": {
     "coffee": {
       "status": "live",
       "source": "upstream",
       "sourceUpdatedAt": "2027-01-01T03:48:49.000Z",
-      "fetchedAt": "2027-01-01T14:48:20.701Z",
-      "ageSeconds": 39571
+      "fetchedAt": "2027-01-01T14:58:17.437Z",
+      "ageSeconds": 40168
     },
     "robusta": {
       "status": "live",
       "source": "coffee futures upstream",
       "sourceUpdatedAt": "2027-01-01T03:48:49.000Z",
-      "fetchedAt": "2027-01-01T14:48:20.701Z",
-      "ageSeconds": 39571
+      "fetchedAt": "2027-01-01T14:58:17.437Z",
+      "ageSeconds": 40168
     },
     "arabica": {
       "status": "live",
       "source": "coffee futures upstream",
       "sourceUpdatedAt": "2027-01-01T03:48:49.000Z",
-      "fetchedAt": "2027-01-01T14:48:20.701Z",
-      "ageSeconds": 39571
+      "fetchedAt": "2027-01-01T14:58:17.437Z",
+      "ageSeconds": 40168
     },
     "durian": {
       "status": "snapshot",
       "source": "durian upstream",
       "sourceUpdatedAt": "2026-12-31T01:23:00.000Z",
       "fetchedAt": "2026-12-31T16:58:16.333Z",
-      "ageSeconds": 134720
+      "ageSeconds": 135317
     },
     "gold": {
       "status": "snapshot",
       "source": "gold/fx upstream",
       "sourceUpdatedAt": "2026-12-31T08:40:55.000Z",
       "fetchedAt": "2026-12-31T16:58:16.333Z",
-      "ageSeconds": 108445
+      "ageSeconds": 109042
     },
     "pepper": {
       "status": "snapshot",
       "source": "pepper upstream",
       "sourceUpdatedAt": "2026-12-31T10:35:00.000Z",
       "fetchedAt": "2026-12-31T16:58:16.333Z",
-      "ageSeconds": 101600
+      "ageSeconds": 102197
     }
   },
   "data": {
@@ -1138,8 +1138,8 @@
     "coffee": "ok",
     "robusta": "ok",
     "arabica": "ok",
-    "durian": "unavailable",
-    "pepper": "unavailable",
+    "durian": "stale",
+    "pepper": "stale",
     "gold": "stale"
   }
 }
