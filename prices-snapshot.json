@@ -1,52 +1,52 @@
 {
   "schemaVersion": 1,
-  "fetchedAt": "2027-01-01T06:58:11.837Z",
+  "fetchedAt": "2027-01-01T07:08:12.941Z",
   "source": "upstream + coffee futures upstream + durian upstream + gold/fx upstream + pepper upstream",
   "sourceUpdatedAt": "2027-01-01T03:48:49.000Z",
-  "ageSeconds": 106516,
+  "ageSeconds": 107116,
   "status": "stale",
   "groups": {
     "coffee": {
       "status": "live",
       "source": "upstream",
       "sourceUpdatedAt": "2027-01-01T03:48:49.000Z",
-      "fetchedAt": "2027-01-01T06:58:16.421Z",
-      "ageSeconds": 11367
+      "fetchedAt": "2027-01-01T07:08:16.850Z",
+      "ageSeconds": 11967
     },
     "robusta": {
       "status": "live",
       "source": "coffee futures upstream",
       "sourceUpdatedAt": "2027-01-01T03:48:49.000Z",
-      "fetchedAt": "2027-01-01T06:58:16.421Z",
-      "ageSeconds": 11367
+      "fetchedAt": "2027-01-01T07:08:16.850Z",
+      "ageSeconds": 11967
     },
     "arabica": {
       "status": "live",
       "source": "coffee futures upstream",
       "sourceUpdatedAt": "2027-01-01T03:48:49.000Z",
-      "fetchedAt": "2027-01-01T06:58:16.421Z",
-      "ageSeconds": 11367
+      "fetchedAt": "2027-01-01T07:08:16.850Z",
+      "ageSeconds": 11967
     },
     "durian": {
       "status": "snapshot",
       "source": "durian upstream",
       "sourceUpdatedAt": "2026-12-31T01:23:00.000Z",
       "fetchedAt": "2026-12-31T16:58:16.333Z",
-      "ageSeconds": 106516
+      "ageSeconds": 107116
     },
     "gold": {
       "status": "snapshot",
       "source": "gold/fx upstream",
       "sourceUpdatedAt": "2026-12-31T08:40:55.000Z",
       "fetchedAt": "2026-12-31T16:58:16.333Z",
-      "ageSeconds": 80241
+      "ageSeconds": 80841
     },
     "pepper": {
       "status": "snapshot",
       "source": "pepper upstream",
       "sourceUpdatedAt": "2026-12-31T10:35:00.000Z",
       "fetchedAt": "2026-12-31T16:58:16.333Z",
-      "ageSeconds": 73396
+      "ageSeconds": 73996
     }
   },
   "data": {
