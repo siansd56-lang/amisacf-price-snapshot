@@ -1,79 +1,90 @@
 {
   "schemaVersion": 1,
-  "fetchedAt": "2027-01-01T16:58:14.986Z",
+  "fetchedAt": "2027-01-02T00:38:12.220Z",
   "source": "upstream + coffee futures upstream + durian upstream + gold/fx upstream + pepper upstream",
-  "sourceUpdatedAt": "2027-01-01T03:48:49.000Z",
-  "ageSeconds": 142518,
+  "sourceUpdatedAt": "2027-01-02T00:33:15.000Z",
+  "ageSeconds": 170116,
   "status": "stale",
   "groups": {
     "coffee": {
       "status": "live",
       "source": "upstream",
-      "sourceUpdatedAt": "2027-01-01T03:48:49.000Z",
-      "fetchedAt": "2027-01-01T16:58:18.647Z",
-      "ageSeconds": 47369
+      "sourceUpdatedAt": "2027-01-02T00:33:15.000Z",
+      "fetchedAt": "2027-01-02T00:38:16.173Z",
+      "ageSeconds": 301
     },
     "robusta": {
       "status": "live",
       "source": "coffee futures upstream",
-      "sourceUpdatedAt": "2027-01-01T03:48:49.000Z",
-      "fetchedAt": "2027-01-01T16:58:18.647Z",
-      "ageSeconds": 47369
+      "sourceUpdatedAt": "2027-01-02T00:33:15.000Z",
+      "fetchedAt": "2027-01-02T00:38:16.173Z",
+      "ageSeconds": 301
     },
     "arabica": {
       "status": "live",
       "source": "coffee futures upstream",
-      "sourceUpdatedAt": "2027-01-01T03:48:49.000Z",
-      "fetchedAt": "2027-01-01T16:58:18.647Z",
-      "ageSeconds": 47369
+      "sourceUpdatedAt": "2027-01-02T00:33:15.000Z",
+      "fetchedAt": "2027-01-02T00:38:16.173Z",
+      "ageSeconds": 301
     },
     "durian": {
       "status": "snapshot",
       "source": "durian upstream",
       "sourceUpdatedAt": "2026-12-31T01:23:00.000Z",
       "fetchedAt": "2026-12-31T16:58:16.333Z",
-      "ageSeconds": 142518
+      "ageSeconds": 170116
     },
     "gold": {
       "status": "snapshot",
       "source": "gold/fx upstream",
       "sourceUpdatedAt": "2026-12-31T08:40:55.000Z",
       "fetchedAt": "2026-12-31T16:58:16.333Z",
-      "ageSeconds": 116243
+      "ageSeconds": 143841
     },
     "pepper": {
       "status": "snapshot",
       "source": "pepper upstream",
       "sourceUpdatedAt": "2026-12-31T10:35:00.000Z",
       "fetchedAt": "2026-12-31T16:58:16.333Z",
-      "ageSeconds": 109398
+      "ageSeconds": 136996
     }
   },
   "data": {
     "domestic": [
       {
+        "name": "Tây Nguyên",
+        "price": "73.200 – 73.500",
+        "change": "-300",
+        "changeType": "down",
+        "note": "Vùng nguyên liệu Tây Nguyên"
+      },
+      {
         "name": "Đắk Lắk",
-        "price": "73,500",
-        "change": "+100",
+        "price": "73.400",
+        "change": "-600",
+        "changeType": "down",
         "note": "Cư M'gar, Ea H'leo, Buôn Hồ"
       },
       {
-        "name": "Lâm Đồng",
-        "price": "73,200",
-        "change": "",
-        "note": "Bảo Lộc, Di Linh, Lâm Hà"
-      },
-      {
         "name": "Gia Lai",
-        "price": "73,500",
-        "change": "+100",
+        "price": "73.400",
+        "change": "-600",
+        "changeType": "down",
         "note": "Chư Prông, Pleiku, Ia Grai"
       },
       {
         "name": "Đắk Nông",
-        "price": "73,500",
-        "change": "",
+        "price": "73.500",
+        "change": "-500",
+        "changeType": "down",
         "note": "Gia Nghĩa, Đắk R'lấp"
+      },
+      {
+        "name": "Lâm Đồng",
+        "price": "73.200",
+        "change": "-300",
+        "changeType": "down",
+        "note": "Bảo Lộc, Di Linh, Lâm Hà"
       },
       {
         "name": "Hồ tiêu",
@@ -238,11 +249,11 @@
       }
     ],
     "meta": {
-      "date": "01/01/2027",
-      "time": "10:48",
-      "average": "73.200 – 73.500",
-      "change": "+100",
-      "title": "Giá cà phê hôm nay ngày 01/01/2027"
+      "date": "02/01/2027",
+      "time": "07:33",
+      "average": "73.200 – 7.320.073.500",
+      "change": "-300",
+      "title": "Giá cà phê hôm nay ngày 02/01/2027"
     },
     "durianPrices": {
       "date": "31/12/2026",
