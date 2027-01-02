@@ -1,52 +1,52 @@
 {
   "schemaVersion": 1,
-  "fetchedAt": "2027-01-02T13:28:12.856Z",
+  "fetchedAt": "2027-01-02T13:38:12.886Z",
   "source": "upstream + coffee futures upstream + durian upstream + gold/fx upstream + pepper upstream",
   "sourceUpdatedAt": "2027-01-02T00:37:00.000Z",
-  "ageSeconds": 121166,
+  "ageSeconds": 121766,
   "status": "recent_snapshot",
   "groups": {
     "coffee": {
       "status": "live",
       "source": "upstream",
       "sourceUpdatedAt": "2027-01-01T03:48:49.000Z",
-      "fetchedAt": "2027-01-02T13:28:15.775Z",
-      "ageSeconds": 121166
+      "fetchedAt": "2027-01-02T13:38:15.799Z",
+      "ageSeconds": 121766
     },
     "robusta": {
       "status": "live",
       "source": "coffee futures upstream",
       "sourceUpdatedAt": "2027-01-01T03:48:49.000Z",
-      "fetchedAt": "2027-01-02T13:28:15.775Z",
-      "ageSeconds": 121166
+      "fetchedAt": "2027-01-02T13:38:15.799Z",
+      "ageSeconds": 121766
     },
     "arabica": {
       "status": "live",
       "source": "coffee futures upstream",
       "sourceUpdatedAt": "2027-01-01T03:48:49.000Z",
-      "fetchedAt": "2027-01-02T13:28:15.775Z",
-      "ageSeconds": 121166
+      "fetchedAt": "2027-01-02T13:38:15.799Z",
+      "ageSeconds": 121766
     },
     "durian": {
       "status": "live",
       "source": "durian upstream",
       "sourceUpdatedAt": "2027-01-02T00:37:00.000Z",
-      "fetchedAt": "2027-01-02T13:28:15.775Z",
-      "ageSeconds": 46275
+      "fetchedAt": "2027-01-02T13:38:15.799Z",
+      "ageSeconds": 46875
     },
     "gold": {
       "status": "live",
       "source": "gold/fx upstream",
       "sourceUpdatedAt": "2027-01-01T16:00:00.000Z",
-      "fetchedAt": "2027-01-02T13:28:15.775Z",
-      "ageSeconds": 77295
+      "fetchedAt": "2027-01-02T13:38:15.799Z",
+      "ageSeconds": 77895
     },
     "pepper": {
       "status": "live",
       "source": "pepper upstream",
-      "sourceUpdatedAt": "2027-01-01T10:35:00.000Z",
-      "fetchedAt": "2027-01-02T13:28:15.775Z",
-      "ageSeconds": 96795
+      "sourceUpdatedAt": "2027-01-01T13:36:00.000Z",
+      "fetchedAt": "2027-01-02T13:38:15.799Z",
+      "ageSeconds": 86535
     }
   },
   "data": {
@@ -1047,7 +1047,7 @@
     },
     "pepperPrices": {
       "date": "01/01/2027",
-      "updatedAt": "17:35 01/01",
+      "updatedAt": "20:36 01/01",
       "regions": {
         "gialai": {
           "name": "Gia Lai",
