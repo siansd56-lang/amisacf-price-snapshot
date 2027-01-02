@@ -1,52 +1,52 @@
 {
   "schemaVersion": 1,
-  "fetchedAt": "2027-01-02T09:38:11.866Z",
+  "fetchedAt": "2027-01-02T09:48:12.339Z",
   "source": "upstream + coffee futures upstream + durian upstream + gold/fx upstream + pepper upstream",
   "sourceUpdatedAt": "2027-01-02T00:37:00.000Z",
-  "ageSeconds": 107365,
+  "ageSeconds": 107966,
   "status": "recent_snapshot",
   "groups": {
     "coffee": {
       "status": "live",
       "source": "upstream",
       "sourceUpdatedAt": "2027-01-01T03:48:49.000Z",
-      "fetchedAt": "2027-01-02T09:38:14.818Z",
-      "ageSeconds": 107365
+      "fetchedAt": "2027-01-02T09:48:15.058Z",
+      "ageSeconds": 107966
     },
     "robusta": {
       "status": "live",
       "source": "coffee futures upstream",
       "sourceUpdatedAt": "2027-01-01T03:48:49.000Z",
-      "fetchedAt": "2027-01-02T09:38:14.818Z",
-      "ageSeconds": 107365
+      "fetchedAt": "2027-01-02T09:48:15.058Z",
+      "ageSeconds": 107966
     },
     "arabica": {
       "status": "live",
       "source": "coffee futures upstream",
       "sourceUpdatedAt": "2027-01-01T03:48:49.000Z",
-      "fetchedAt": "2027-01-02T09:38:14.818Z",
-      "ageSeconds": 107365
+      "fetchedAt": "2027-01-02T09:48:15.058Z",
+      "ageSeconds": 107966
     },
     "durian": {
       "status": "live",
       "source": "durian upstream",
       "sourceUpdatedAt": "2027-01-02T00:37:00.000Z",
-      "fetchedAt": "2027-01-02T09:38:14.818Z",
-      "ageSeconds": 32474
+      "fetchedAt": "2027-01-02T09:48:15.058Z",
+      "ageSeconds": 33075
     },
     "gold": {
       "status": "live",
       "source": "gold/fx upstream",
       "sourceUpdatedAt": "2027-01-01T16:00:00.000Z",
-      "fetchedAt": "2027-01-02T09:38:14.818Z",
-      "ageSeconds": 63494
+      "fetchedAt": "2027-01-02T09:48:15.058Z",
+      "ageSeconds": 64095
     },
     "pepper": {
       "status": "live",
       "source": "pepper upstream",
-      "sourceUpdatedAt": "2027-01-01T03:49:00.000Z",
-      "fetchedAt": "2027-01-02T09:38:14.818Z",
-      "ageSeconds": 107354
+      "sourceUpdatedAt": "2027-01-01T09:42:00.000Z",
+      "fetchedAt": "2027-01-02T09:48:15.058Z",
+      "ageSeconds": 86775
     }
   },
   "data": {
@@ -1047,10 +1047,17 @@
     },
     "pepperPrices": {
       "date": "01/01/2027",
-      "updatedAt": "10:49 01/01",
+      "updatedAt": "16:42 01/01",
       "regions": {
         "gialai": {
           "name": "Gia Lai",
+          "blackPrice": "133.000",
+          "whitePrice": "---",
+          "change": "+500",
+          "changeType": "up"
+        },
+        "baria": {
+          "name": "Bà Rịa - Vũng Tàu",
           "blackPrice": "133.000",
           "whitePrice": "---",
           "change": "+500",
@@ -1080,7 +1087,7 @@
       },
       "allProvinces": [
         {
-          "id": "pepper-gt-1",
+          "id": "pepper-gcp-1",
           "province": "Gia Lai",
           "area": "Tây Nguyên",
           "blackPrice": "133.000",
@@ -1089,7 +1096,16 @@
           "changeType": "up"
         },
         {
-          "id": "pepper-gt-3",
+          "id": "pepper-gcp-2",
+          "province": "Bà Rịa - Vũng Tàu",
+          "area": "Đông Nam Bộ",
+          "blackPrice": "133.000",
+          "whitePrice": "—",
+          "change": "+500",
+          "changeType": "up"
+        },
+        {
+          "id": "pepper-gcp-3",
           "province": "Đắk Lắk",
           "area": "Tây Nguyên",
           "blackPrice": "135.000",
@@ -1098,7 +1114,7 @@
           "changeType": "up"
         },
         {
-          "id": "pepper-gt-4",
+          "id": "pepper-gcp-4",
           "province": "Bình Phước",
           "area": "Đông Nam Bộ",
           "blackPrice": "133.500",
@@ -1107,7 +1123,7 @@
           "changeType": "up"
         },
         {
-          "id": "pepper-gt-5",
+          "id": "pepper-gcp-5",
           "province": "Đắk Nông",
           "area": "Tây Nguyên",
           "blackPrice": "135.000",
