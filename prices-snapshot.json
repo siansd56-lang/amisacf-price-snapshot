@@ -1,90 +1,79 @@
 {
   "schemaVersion": 1,
-  "fetchedAt": "2027-01-02T07:48:13.087Z",
+  "fetchedAt": "2027-01-02T07:58:10.871Z",
   "source": "upstream + coffee futures upstream + durian upstream + gold/fx upstream + pepper upstream",
-  "sourceUpdatedAt": "2027-01-02T00:33:15.000Z",
-  "ageSeconds": 195916,
-  "status": "stale",
+  "sourceUpdatedAt": "2027-01-02T00:37:00.000Z",
+  "ageSeconds": 101364,
+  "status": "recent_snapshot",
   "groups": {
     "coffee": {
       "status": "live",
       "source": "upstream",
-      "sourceUpdatedAt": "2027-01-02T00:33:15.000Z",
-      "fetchedAt": "2027-01-02T07:48:16.814Z",
-      "ageSeconds": 26101
+      "sourceUpdatedAt": "2027-01-01T03:48:49.000Z",
+      "fetchedAt": "2027-01-02T07:58:13.898Z",
+      "ageSeconds": 101364
     },
     "robusta": {
       "status": "live",
       "source": "coffee futures upstream",
-      "sourceUpdatedAt": "2027-01-02T00:33:15.000Z",
-      "fetchedAt": "2027-01-02T07:48:16.814Z",
-      "ageSeconds": 26101
+      "sourceUpdatedAt": "2027-01-01T03:48:49.000Z",
+      "fetchedAt": "2027-01-02T07:58:13.898Z",
+      "ageSeconds": 101364
     },
     "arabica": {
       "status": "live",
       "source": "coffee futures upstream",
-      "sourceUpdatedAt": "2027-01-02T00:33:15.000Z",
-      "fetchedAt": "2027-01-02T07:48:16.814Z",
-      "ageSeconds": 26101
+      "sourceUpdatedAt": "2027-01-01T03:48:49.000Z",
+      "fetchedAt": "2027-01-02T07:58:13.898Z",
+      "ageSeconds": 101364
     },
     "durian": {
-      "status": "snapshot",
+      "status": "live",
       "source": "durian upstream",
-      "sourceUpdatedAt": "2026-12-31T01:23:00.000Z",
-      "fetchedAt": "2026-12-31T16:58:16.333Z",
-      "ageSeconds": 195916
+      "sourceUpdatedAt": "2027-01-02T00:37:00.000Z",
+      "fetchedAt": "2027-01-02T07:58:13.898Z",
+      "ageSeconds": 26473
     },
     "gold": {
-      "status": "snapshot",
+      "status": "live",
       "source": "gold/fx upstream",
-      "sourceUpdatedAt": "2026-12-31T08:40:55.000Z",
-      "fetchedAt": "2026-12-31T16:58:16.333Z",
-      "ageSeconds": 169641
+      "sourceUpdatedAt": "2027-01-01T16:00:00.000Z",
+      "fetchedAt": "2027-01-02T07:58:13.898Z",
+      "ageSeconds": 57493
     },
     "pepper": {
-      "status": "snapshot",
+      "status": "live",
       "source": "pepper upstream",
-      "sourceUpdatedAt": "2026-12-31T10:35:00.000Z",
-      "fetchedAt": "2026-12-31T16:58:16.333Z",
-      "ageSeconds": 162796
+      "sourceUpdatedAt": "2027-01-01T03:49:00.000Z",
+      "fetchedAt": "2027-01-02T07:58:13.898Z",
+      "ageSeconds": 101353
     }
   },
   "data": {
     "domestic": [
       {
-        "name": "Tây Nguyên",
-        "price": "73.200 – 73.500",
-        "change": "-300",
-        "changeType": "down",
-        "note": "Vùng nguyên liệu Tây Nguyên"
-      },
-      {
         "name": "Đắk Lắk",
-        "price": "73.400",
-        "change": "-600",
-        "changeType": "down",
+        "price": "73,500",
+        "change": "+100",
         "note": "Cư M'gar, Ea H'leo, Buôn Hồ"
       },
       {
+        "name": "Lâm Đồng",
+        "price": "73,200",
+        "change": "",
+        "note": "Bảo Lộc, Di Linh, Lâm Hà"
+      },
+      {
         "name": "Gia Lai",
-        "price": "73.400",
-        "change": "-600",
-        "changeType": "down",
+        "price": "73,500",
+        "change": "+100",
         "note": "Chư Prông, Pleiku, Ia Grai"
       },
       {
         "name": "Đắk Nông",
-        "price": "73.500",
-        "change": "-500",
-        "changeType": "down",
+        "price": "73,500",
+        "change": "",
         "note": "Gia Nghĩa, Đắk R'lấp"
-      },
-      {
-        "name": "Lâm Đồng",
-        "price": "73.200",
-        "change": "-300",
-        "changeType": "down",
-        "note": "Bảo Lộc, Di Linh, Lâm Hà"
       },
       {
         "name": "Hồ tiêu",
@@ -249,15 +238,15 @@
       }
     ],
     "meta": {
-      "date": "02/01/2027",
-      "time": "07:33",
-      "average": "73.200 – 7.320.073.500",
-      "change": "-300",
-      "title": "Giá cà phê hôm nay ngày 02/01/2027"
+      "date": "01/01/2027",
+      "time": "10:48",
+      "average": "73.200 – 73.500",
+      "change": "+100",
+      "title": "Giá cà phê hôm nay ngày 01/01/2027"
     },
     "durianPrices": {
-      "date": "31/12/2026",
-      "updatedAt": "08:23 31/12",
+      "date": "01/01/2027",
+      "updatedAt": "07:37 02/01",
       "regions": {
         "daklak": {
           "name": "Đắk Lắk (Tây Nguyên)",
@@ -320,16 +309,16 @@
           "short": "Tiền Giang",
           "thai": {
             "a": {
-              "min": 118000,
-              "max": 120000,
-              "label": "118.000 – 120.000",
-              "change": "-7.000"
+              "min": 132000,
+              "max": 132000,
+              "label": "132.000",
+              "change": "0"
             },
             "b": {
-              "min": 98000,
-              "max": 100000,
-              "label": "98.000 – 100.000",
-              "change": "-7.000"
+              "min": 97000,
+              "max": 108000,
+              "label": "97.000 – 108.000",
+              "change": "-11.000"
             },
             "xo": {
               "min": 53000,
@@ -338,36 +327,36 @@
               "change": "-5.000"
             },
             "dep": {
-              "min": 98000,
-              "max": 100000,
-              "label": "98.000 – 100.000",
-              "change": "-7.000"
+              "min": 97000,
+              "max": 108000,
+              "label": "97.000 – 108.000",
+              "change": "-11.000"
             }
           },
           "ri6": {
             "a": {
-              "min": 81000,
-              "max": 84000,
-              "label": "81.000 – 84.000",
-              "change": "0"
+              "min": 79000,
+              "max": 86000,
+              "label": "79.000 – 86.000",
+              "change": "-11.000"
             },
             "b": {
-              "min": 50000,
-              "max": 70000,
-              "label": "50.000 – 70.000",
-              "change": "-17.000"
+              "min": 64000,
+              "max": 67000,
+              "label": "64.000 – 67.000",
+              "change": "+14.000"
             },
             "xo": {
-              "min": 0,
-              "max": 0,
-              "label": "---",
+              "min": 39000,
+              "max": 39000,
+              "label": "39.000",
               "change": "0"
             },
             "dep": {
-              "min": 50000,
-              "max": 70000,
-              "label": "50.000 – 70.000",
-              "change": "-17.000"
+              "min": 64000,
+              "max": 67000,
+              "label": "64.000 – 67.000",
+              "change": "+14.000"
             }
           }
         },
@@ -544,16 +533,16 @@
           "short": "Tiền Giang",
           "thai": {
             "a": {
-              "min": 118000,
-              "max": 120000,
-              "label": "118.000 – 120.000",
-              "change": "-7.000"
+              "min": 132000,
+              "max": 132000,
+              "label": "132.000",
+              "change": "0"
             },
             "b": {
-              "min": 98000,
-              "max": 100000,
-              "label": "98.000 – 100.000",
-              "change": "-7.000"
+              "min": 97000,
+              "max": 108000,
+              "label": "97.000 – 108.000",
+              "change": "-11.000"
             },
             "xo": {
               "min": 53000,
@@ -562,36 +551,36 @@
               "change": "-5.000"
             },
             "dep": {
-              "min": 98000,
-              "max": 100000,
-              "label": "98.000 – 100.000",
-              "change": "-7.000"
+              "min": 97000,
+              "max": 108000,
+              "label": "97.000 – 108.000",
+              "change": "-11.000"
             }
           },
           "ri6": {
             "a": {
-              "min": 81000,
-              "max": 84000,
-              "label": "81.000 – 84.000",
-              "change": "0"
+              "min": 79000,
+              "max": 86000,
+              "label": "79.000 – 86.000",
+              "change": "-11.000"
             },
             "b": {
-              "min": 50000,
-              "max": 70000,
-              "label": "50.000 – 70.000",
-              "change": "-17.000"
+              "min": 64000,
+              "max": 67000,
+              "label": "64.000 – 67.000",
+              "change": "+14.000"
             },
             "xo": {
-              "min": 0,
-              "max": 0,
-              "label": "---",
+              "min": 39000,
+              "max": 39000,
+              "label": "39.000",
               "change": "0"
             },
             "dep": {
-              "min": 50000,
-              "max": 70000,
-              "label": "50.000 – 70.000",
-              "change": "-17.000"
+              "min": 64000,
+              "max": 67000,
+              "label": "64.000 – 67.000",
+              "change": "+14.000"
             }
           }
         },
@@ -660,10 +649,10 @@
           "variety": "Dona (Thái) loại A",
           "region": "Tiền Giang",
           "area": "Miền Tây",
-          "gardenPrice": "118.000 - 120.000",
+          "gardenPrice": "132.000",
           "wholesalePrice": "---",
-          "change": "-7.000",
-          "changeType": "down"
+          "change": "0",
+          "changeType": "flat"
         },
         {
           "id": "durian-bgns-2",
@@ -671,9 +660,9 @@
           "variety": "Dona (Thái) loại B",
           "region": "Tiền Giang",
           "area": "Miền Tây",
-          "gardenPrice": "98.000 - 100.000",
+          "gardenPrice": "97.000 - 108.000",
           "wholesalePrice": "---",
-          "change": "-7.000",
+          "change": "-11.000",
           "changeType": "down"
         },
         {
@@ -737,9 +726,9 @@
           "variety": "Sầu riêng Ri6 loại A",
           "region": "Tiền Giang",
           "area": "Miền Tây",
-          "gardenPrice": "81.000 - 84.000",
+          "gardenPrice": "79.000 - 86.000",
           "wholesalePrice": "---",
-          "change": "0",
+          "change": "-11.000",
           "changeType": "down"
         },
         {
@@ -748,10 +737,10 @@
           "variety": "Sầu riêng Ri6 loại B",
           "region": "Tiền Giang",
           "area": "Miền Tây",
-          "gardenPrice": "50.000 - 70.000",
+          "gardenPrice": "64.000 - 67.000",
           "wholesalePrice": "---",
-          "change": "-17.000",
-          "changeType": "down"
+          "change": "+14.000",
+          "changeType": "up"
         },
         {
           "id": "durian-bgns-10",
@@ -759,7 +748,7 @@
           "variety": "Sầu riêng Ri6 loại C",
           "region": "Tiền Giang",
           "area": "Miền Tây",
-          "gardenPrice": "Thương lượng",
+          "gardenPrice": "39.000",
           "wholesalePrice": "---",
           "change": "0",
           "changeType": "flat"
@@ -792,9 +781,9 @@
           "variety": "Sầu riêng Musang King loại A",
           "region": "Tây Nguyên",
           "area": "Tây Nguyên",
-          "gardenPrice": "135.000 - 136.000",
+          "gardenPrice": "135.000 - 138.000",
           "wholesalePrice": "---",
-          "change": "+2.000",
+          "change": "0",
           "changeType": "up"
         },
         {
@@ -803,10 +792,10 @@
           "variety": "Sầu riêng Musang King loại B",
           "region": "Tây Nguyên",
           "area": "Tây Nguyên",
-          "gardenPrice": "115.000 - 116.000",
+          "gardenPrice": "115.000",
           "wholesalePrice": "---",
-          "change": "-3.000",
-          "changeType": "down"
+          "change": "0",
+          "changeType": "flat"
         },
         {
           "id": "durian-bgns-15",
@@ -836,10 +825,10 @@
           "variety": "Sầu riêng Sáu Hữu",
           "region": "Tây Nguyên",
           "area": "Tây Nguyên",
-          "gardenPrice": "80.000",
+          "gardenPrice": "80.000 - 82.000",
           "wholesalePrice": "---",
-          "change": "-2.000",
-          "changeType": "down"
+          "change": "0",
+          "changeType": "up"
         },
         {
           "id": "durian-bgns-20",
@@ -847,10 +836,10 @@
           "variety": "Sầu riêng Sáu Hữu loại B",
           "region": "Tây Nguyên",
           "area": "Tây Nguyên",
-          "gardenPrice": "60.000",
+          "gardenPrice": "70.000",
           "wholesalePrice": "---",
-          "change": "0",
-          "changeType": "flat"
+          "change": "+10.000",
+          "changeType": "up"
         },
         {
           "id": "durian-bgns-21",
@@ -1043,104 +1032,88 @@
     },
     "goldRate": {
       "gold_price": {
-        "sjc_buy": "129,100",
-        "sjc_sell": "133,100"
+        "sjc_buy": "129,500",
+        "sjc_sell": "133,500"
       },
       "usd_rate": {
         "vcb_usd_buy": 25790,
         "vcb_usd_sell": 26200,
         "vcb_usd_transfer": 25820,
-        "time_update": "2026-12-31 15:40:55",
+        "time_update": "2027-01-01 23:00:00",
         "vcb_inr_buy": 0,
         "vcb_inr_sell": 287.81,
         "vcb_inr_transfer": 275.93
       }
     },
     "pepperPrices": {
-      "date": "31/12/2026",
-      "updatedAt": "17:35 31/12",
+      "date": "01/01/2027",
+      "updatedAt": "10:49 01/01",
       "regions": {
         "gialai": {
           "name": "Gia Lai",
-          "blackPrice": "132.500",
+          "blackPrice": "133.000",
           "whitePrice": "---",
-          "change": "-1.500",
-          "changeType": "down"
-        },
-        "baria": {
-          "name": "Bà Rịa - Vũng Tàu",
-          "blackPrice": "132.500",
-          "whitePrice": "---",
-          "change": "-1.500",
-          "changeType": "down"
+          "change": "+500",
+          "changeType": "up"
         },
         "daklak": {
           "name": "Đắk Lắk",
-          "blackPrice": "134.500",
+          "blackPrice": "135.000",
           "whitePrice": "---",
-          "change": "-1.500",
-          "changeType": "down"
+          "change": "+500",
+          "changeType": "up"
         },
         "binhphuoc": {
           "name": "Bình Phước",
-          "blackPrice": "132.500",
+          "blackPrice": "133.500",
           "whitePrice": "---",
-          "change": "-1.500",
-          "changeType": "down"
+          "change": "+1.000",
+          "changeType": "up"
         },
         "daknong": {
           "name": "Đắk Nông",
-          "blackPrice": "134.000",
+          "blackPrice": "135.000",
           "whitePrice": "---",
-          "change": "-1.500",
-          "changeType": "down"
+          "change": "+1.000",
+          "changeType": "up"
         }
       },
       "allProvinces": [
         {
-          "id": "pepper-gcp-1",
+          "id": "pepper-gt-1",
           "province": "Gia Lai",
           "area": "Tây Nguyên",
-          "blackPrice": "132.500",
+          "blackPrice": "133.000",
           "whitePrice": "—",
-          "change": "-1.500",
-          "changeType": "down"
+          "change": "+500",
+          "changeType": "up"
         },
         {
-          "id": "pepper-gcp-2",
-          "province": "Bà Rịa - Vũng Tàu",
-          "area": "Đông Nam Bộ",
-          "blackPrice": "132.500",
-          "whitePrice": "—",
-          "change": "-1.500",
-          "changeType": "down"
-        },
-        {
-          "id": "pepper-gcp-3",
+          "id": "pepper-gt-3",
           "province": "Đắk Lắk",
           "area": "Tây Nguyên",
-          "blackPrice": "134.500",
+          "blackPrice": "135.000",
           "whitePrice": "—",
-          "change": "-1.500",
-          "changeType": "down"
+          "change": "+500",
+          "changeType": "up"
         },
         {
-          "id": "pepper-gcp-4",
+          "id": "pepper-gt-4",
           "province": "Bình Phước",
           "area": "Đông Nam Bộ",
-          "blackPrice": "132.500",
+          "blackPrice": "133.500",
           "whitePrice": "—",
-          "change": "-1.500",
-          "changeType": "down"
+          "change": "+1.000",
+          "changeType": "up"
         },
         {
-          "id": "pepper-gcp-5",
+          "id": "pepper-gt-5",
           "province": "Đắk Nông",
           "area": "Tây Nguyên",
-          "blackPrice": "134.000",
+          "blackPrice": "135.000",
           "whitePrice": "—",
-          "change": "-1.500",
-          "changeType": "down"
+          "change": "+1.000",
+          "changeType": "up"
         }
       ]
     }
@@ -1149,8 +1122,8 @@
     "coffee": "ok",
     "robusta": "ok",
     "arabica": "ok",
-    "durian": "stale",
-    "pepper": "stale",
-    "gold": "stale"
+    "durian": "ok",
+    "pepper": "ok",
+    "gold": "ok"
   }
 }
