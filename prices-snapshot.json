@@ -1,52 +1,52 @@
 {
   "schemaVersion": 1,
-  "fetchedAt": "2027-01-02T09:28:13.131Z",
+  "fetchedAt": "2027-01-02T09:33:30.621Z",
   "source": "upstream + coffee futures upstream + durian upstream + gold/fx upstream + pepper upstream",
   "sourceUpdatedAt": "2027-01-02T00:37:00.000Z",
-  "ageSeconds": 106767,
+  "ageSeconds": 107086,
   "status": "recent_snapshot",
   "groups": {
     "coffee": {
       "status": "live",
       "source": "upstream",
       "sourceUpdatedAt": "2027-01-01T03:48:49.000Z",
-      "fetchedAt": "2027-01-02T09:28:16.072Z",
-      "ageSeconds": 106767
+      "fetchedAt": "2027-01-02T09:33:35.003Z",
+      "ageSeconds": 107086
     },
     "robusta": {
       "status": "live",
       "source": "coffee futures upstream",
       "sourceUpdatedAt": "2027-01-01T03:48:49.000Z",
-      "fetchedAt": "2027-01-02T09:28:16.072Z",
-      "ageSeconds": 106767
+      "fetchedAt": "2027-01-02T09:33:35.003Z",
+      "ageSeconds": 107086
     },
     "arabica": {
       "status": "live",
       "source": "coffee futures upstream",
       "sourceUpdatedAt": "2027-01-01T03:48:49.000Z",
-      "fetchedAt": "2027-01-02T09:28:16.072Z",
-      "ageSeconds": 106767
+      "fetchedAt": "2027-01-02T09:33:35.003Z",
+      "ageSeconds": 107086
     },
     "durian": {
       "status": "live",
       "source": "durian upstream",
       "sourceUpdatedAt": "2027-01-02T00:37:00.000Z",
-      "fetchedAt": "2027-01-02T09:28:16.072Z",
-      "ageSeconds": 31876
+      "fetchedAt": "2027-01-02T09:33:35.003Z",
+      "ageSeconds": 32195
     },
     "gold": {
       "status": "live",
       "source": "gold/fx upstream",
       "sourceUpdatedAt": "2027-01-01T16:00:00.000Z",
-      "fetchedAt": "2027-01-02T09:28:16.072Z",
-      "ageSeconds": 62896
+      "fetchedAt": "2027-01-02T09:33:35.003Z",
+      "ageSeconds": 63215
     },
     "pepper": {
       "status": "live",
       "source": "pepper upstream",
       "sourceUpdatedAt": "2027-01-01T03:49:00.000Z",
-      "fetchedAt": "2027-01-02T09:28:16.072Z",
-      "ageSeconds": 106756
+      "fetchedAt": "2027-01-02T09:33:35.003Z",
+      "ageSeconds": 107075
     }
   },
   "data": {
